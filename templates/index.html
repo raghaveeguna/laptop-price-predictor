@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Price Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Laptop Price Predictor</h1>
+        <form action="/predict" method="post">
+            <label for="Company">Company:</label>
+            <select id="Company" name="Company">
+                <option value="Apple">Apple</option>
+                <option value="HP">HP</option>
+                <option value="Dell">Dell</option>
+                <option value="Lenovo">Lenovo</option>
+                <option value="Asus">Asus</option>
+                <option value="Acer">Acer</option>
+                <option value="MSI">MSI</option>
+            </select>
+
+            <label for="TypeName">Type:</label>
+            <select id="TypeName" name="TypeName">
+                <option value="Ultrabook">Ultrabook</option>
+                <option value="Notebook">Notebook</option>
+                <option value="Gaming">Gaming</option>
+                <option value="2 in 1 Convertible">2 in 1 Convertible</option>
+                <option value="Workstation">Workstation</option>
+                <option value="Netbook">Netbook</option>
+            </select>
+
+            <label for="Inches">Screen Size (Inches):</label>
+            <input type="number" id="Inches" name="Inches" step="0.1" value="15.6">
+
+            <label for="ScreenResolution">Screen Resolution:</label>
+            <select id="ScreenResolution" name="ScreenResolution">
+                <option value="Full HD 1920x1080">Full HD 1920x1080</option>
+                <option value="IPS Panel Full HD 1920x1080">IPS Panel Full HD 1920x1080</option>
+                <option value="4K Ultra HD 3840x2160">4K Ultra HD 3840x2160</option>
+                <option value="1366x768">1366x768</option>
+            </select>
+
+            <label for="Cpu">CPU:</label>
+            <select id="Cpu" name="Cpu">
+                <option value="Intel Core i7">Intel Core i7</option>
+                <option value="Intel Core i5">Intel Core i5</option>
+                <option value="Intel Core i3">Intel Core i3</option>
+                <option value="AMD Ryzen 7">AMD Ryzen 7</option>
+                <option value="AMD Ryzen 5">AMD Ryzen 5</option>
+                <option value="Intel Celeron">Intel Celeron</option>
+            </select>
+
+            <label for="Ram">RAM (GB):</label>
+            <select id="Ram" name="Ram">
+                <option value="4">4GB</option>
+                <option value="8">8GB</option>
+                <option value="16">16GB</option>
+                <option value="32">32GB</option>
+                <option value="64">64GB</option>
+            </select>
+
+            <label for="Memory">Memory:</label>
+            <select id="Memory" name="Memory">
+                <option value="256GB SSD">256GB SSD</option>
+                <option value="512GB SSD">512GB SSD</option>
+                <option value="1TB SSD">1TB SSD</option>
+                <option value="1TB HDD">1TB HDD</option>
+                <option value="256GB SSD + 1TB HDD">256GB SSD + 1TB HDD</option>
+            </select>
+
+            <label for="Gpu">GPU:</label>
+            <select id="Gpu" name="Gpu">
+                <option value="Nvidia GeForce RTX 3060">Nvidia GeForce RTX 3060</option>
+                <option value="Nvidia GeForce GTX 1650">Nvidia GeForce GTX 1650</option>
+                <option value="Intel Iris Xe Graphics">Intel Iris Xe Graphics</option>
+                <option value="AMD Radeon Graphics">AMD Radeon Graphics</option>
+                <option value="Nvidia GeForce RTX 3070">Nvidia GeForce RTX 3070</option>
+            </select>
+
+            <label for="OpSys">Operating System:</label>
+            <select id="OpSys" name="OpSys">
+                <option value="Windows 10">Windows 10</option>
+                <option value="Windows 11">Windows 11</option>
+                <option value="macOS">macOS</option>
+                <option value="Linux">Linux</option>
+                <option value="No OS">No OS</option>
+            </select>
+
+            <label for="Weight">Weight (kg):</label>
+            <input type="number" id="Weight" name="Weight" step="0.01" value="2.0">
+
+            <button type="submit">Predict Price</button>
+        </form>
+
+        {% if prediction_text %}
+            <div class="prediction-result">
+                <h2>{{ prediction_text }}</h2>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

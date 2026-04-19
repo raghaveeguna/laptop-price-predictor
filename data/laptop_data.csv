@@ -1,0 +1,1001 @@
+Company,TypeName,Inches,ScreenResolution,Cpu,Ram,Memory,Gpu,OpSys,Weight,Price
+MSI,Notebook,12.9,1366x768,AMD Ryzen 7,16,256GB SSD,AMD Radeon Graphics,macOS,1.24,65804
+Lenovo,Gaming,12.8,4K Ultra HD 3840x2160,Intel Core i5,64,1TB SSD,AMD Radeon Graphics,Linux,2.71,127460
+Asus,Ultrabook,11.8,1366x768,AMD Ryzen 7,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.37,85224
+MSI,Workstation,15.3,1366x768,Intel Core i5,8,1TB HDD,Nvidia GeForce RTX 3070,macOS,2.69,58251
+Dell,Workstation,13.7,1366x768,Intel Core i7,4,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.52,55737
+Asus,2 in 1 Convertible,16.5,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.11,62546
+Asus,Notebook,14.3,Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.58,120290
+MSI,Ultrabook,17.1,Full HD 1920x1080,Intel Core i5,64,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.83,119569
+HP,Notebook,12.7,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB HDD,AMD Radeon Graphics,Windows 11,2.36,38924
+Dell,Ultrabook,16.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.66,60956
+MSI,2 in 1 Convertible,16.0,Full HD 1920x1080,Intel Celeron,16,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.97,58429
+Dell,2 in 1 Convertible,16.0,1366x768,Intel Core i7,4,1TB SSD,Intel Iris Xe Graphics,Linux,2.94,54846
+Dell,Workstation,16.4,4K Ultra HD 3840x2160,Intel Core i7,64,1TB SSD,Nvidia GeForce GTX 1650,Linux,3.43,117378
+Asus,Notebook,15.9,4K Ultra HD 3840x2160,Intel Core i3,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,1.79,52093
+Lenovo,Netbook,15.2,4K Ultra HD 3840x2160,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,1.27,88068
+Dell,Workstation,12.3,1366x768,AMD Ryzen 7,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,1.93,83844
+Acer,Notebook,11.8,Full HD 1920x1080,Intel Core i5,16,256GB SSD,Nvidia GeForce GTX 1650,No OS,2.88,60890
+Asus,Workstation,16.8,IPS Panel Full HD 1920x1080,Intel Core i7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.15,127273
+HP,Netbook,15.1,Full HD 1920x1080,Intel Core i5,16,256GB SSD,Intel Iris Xe Graphics,Windows 11,3.06,56622
+Lenovo,Gaming,16.1,1366x768,Intel Core i7,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Linux,2.42,130805
+Acer,Gaming,14.3,IPS Panel Full HD 1920x1080,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,3.33,77409
+Acer,Gaming,12.3,1366x768,Intel Core i3,16,1TB HDD,AMD Radeon Graphics,macOS,3.37,66574
+HP,Gaming,12.3,4K Ultra HD 3840x2160,AMD Ryzen 5,64,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.27,129909
+Lenovo,Ultrabook,15.5,4K Ultra HD 3840x2160,Intel Core i3,16,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,2.2,51911
+Asus,Gaming,14.1,1366x768,Intel Core i3,16,256GB SSD,Nvidia GeForce GTX 1650,No OS,2.56,68108
+Apple,Netbook,12.7,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,Intel Iris Xe Graphics,macOS,1.71,128401
+Lenovo,2 in 1 Convertible,14.4,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,AMD Radeon Graphics,No OS,2.08,112613
+HP,2 in 1 Convertible,12.0,Full HD 1920x1080,AMD Ryzen 7,4,1TB HDD,Nvidia GeForce RTX 3070,macOS,2.73,62580
+Acer,Ultrabook,14.9,4K Ultra HD 3840x2160,AMD Ryzen 7,16,256GB SSD,AMD Radeon Graphics,Windows 11,1.64,64958
+Asus,Gaming,13.1,Full HD 1920x1080,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.54,86033
+Lenovo,Gaming,16.1,Full HD 1920x1080,Intel Core i3,16,512GB SSD,Nvidia GeForce RTX 3070,No OS,2.77,76652
+Apple,Gaming,13.4,1366x768,Intel Core i7,16,1TB HDD,AMD Radeon Graphics,macOS,1.32,97850
+Apple,Workstation,14.2,1366x768,Intel Core i7,64,1TB SSD,AMD Radeon Graphics,Linux,2.29,137397
+Dell,Notebook,11.7,Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.73,75609
+Dell,Workstation,12.0,4K Ultra HD 3840x2160,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.84,52487
+MSI,Notebook,13.8,1366x768,Intel Celeron,32,256GB SSD,AMD Radeon Graphics,Windows 11,1.55,67984
+HP,Gaming,14.3,Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,3.24,139896
+Lenovo,Gaming,15.0,Full HD 1920x1080,Intel Core i7,16,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.13,81695
+Lenovo,Workstation,13.3,Full HD 1920x1080,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3070,Linux,1.58,67820
+MSI,Workstation,15.6,Full HD 1920x1080,Intel Celeron,4,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.15,47065
+Acer,Notebook,16.5,Full HD 1920x1080,Intel Core i5,32,1TB SSD,AMD Radeon Graphics,macOS,2.08,79521
+Acer,2 in 1 Convertible,16.0,Full HD 1920x1080,Intel Core i5,16,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.13,58026
+MSI,Notebook,11.8,1366x768,Intel Core i7,8,256GB SSD,AMD Radeon Graphics,Windows 11,2.51,60917
+Acer,Workstation,14.3,4K Ultra HD 3840x2160,Intel Core i5,16,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,2.35,71065
+Dell,Netbook,12.2,Full HD 1920x1080,AMD Ryzen 5,16,1TB HDD,Nvidia GeForce RTX 3060,No OS,1.46,65951
+Lenovo,Workstation,13.0,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,1.26,115080
+MSI,Netbook,17.2,1366x768,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,2.85,128498
+Lenovo,Ultrabook,12.4,1366x768,Intel Core i7,64,256GB SSD,AMD Radeon Graphics,Linux,2.44,114043
+Apple,Workstation,14.4,Full HD 1920x1080,Intel Core i3,8,1TB SSD,AMD Radeon Graphics,No OS,1.96,62292
+Dell,Ultrabook,15.1,1366x768,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,macOS,3.04,51404
+Asus,2 in 1 Convertible,15.6,Full HD 1920x1080,Intel Core i7,4,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,2.03,57531
+Dell,Notebook,14.8,4K Ultra HD 3840x2160,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,macOS,3.01,87711
+MSI,Netbook,11.7,4K Ultra HD 3840x2160,Intel Celeron,64,1TB HDD,Intel Iris Xe Graphics,No OS,1.83,97593
+Asus,Notebook,13.5,1366x768,Intel Core i3,64,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.27,96559
+Apple,Ultrabook,14.6,1366x768,Intel Core i5,16,256GB SSD,Intel Iris Xe Graphics,Windows 11,3.34,82282
+MSI,Netbook,12.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.05,59760
+HP,Notebook,13.6,1366x768,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,3.0,57452
+Lenovo,Workstation,11.8,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.77,60988
+Apple,Gaming,12.0,4K Ultra HD 3840x2160,Intel Celeron,64,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.65,144813
+Lenovo,Ultrabook,13.9,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,3.2,66774
+Acer,Notebook,12.4,Full HD 1920x1080,Intel Celeron,4,512GB SSD,Intel Iris Xe Graphics,macOS,1.2,40067
+HP,Ultrabook,14.8,4K Ultra HD 3840x2160,Intel Celeron,32,512GB SSD,Nvidia GeForce GTX 1650,No OS,3.09,70361
+HP,Ultrabook,15.5,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD,AMD Radeon Graphics,macOS,2.47,49711
+Apple,Netbook,16.2,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,macOS,2.56,84856
+HP,Netbook,12.7,Full HD 1920x1080,Intel Celeron,8,512GB SSD,AMD Radeon Graphics,macOS,2.36,43417
+Asus,Gaming,12.6,IPS Panel Full HD 1920x1080,Intel Core i5,32,1TB SSD,AMD Radeon Graphics,Windows 11,3.2,94936
+HP,Workstation,12.2,1366x768,Intel Celeron,64,1TB HDD,Nvidia GeForce GTX 1650,macOS,1.2,96782
+Lenovo,Ultrabook,15.2,Full HD 1920x1080,Intel Core i5,16,256GB SSD,Intel Iris Xe Graphics,macOS,1.73,56866
+Lenovo,Notebook,15.6,4K Ultra HD 3840x2160,Intel Celeron,64,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,3.2,100808
+MSI,2 in 1 Convertible,11.8,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.91,64985
+Lenovo,Ultrabook,16.9,1366x768,Intel Celeron,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,No OS,1.14,105617
+MSI,Ultrabook,11.9,Full HD 1920x1080,Intel Core i3,32,1TB HDD,Nvidia GeForce GTX 1650,Linux,2.34,66121
+Lenovo,Gaming,14.7,Full HD 1920x1080,Intel Celeron,8,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.37,56802
+Asus,Workstation,15.6,4K Ultra HD 3840x2160,Intel Celeron,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.06,67217
+MSI,2 in 1 Convertible,16.6,1366x768,AMD Ryzen 5,4,256GB SSD,Nvidia GeForce RTX 3060,macOS,1.81,56981
+Dell,Netbook,15.7,4K Ultra HD 3840x2160,AMD Ryzen 7,8,1TB HDD,Intel Iris Xe Graphics,No OS,2.74,55557
+Acer,Netbook,16.2,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce GTX 1650,macOS,1.6,76638
+Apple,Notebook,13.5,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,3.02,65243
+Lenovo,2 in 1 Convertible,16.2,1366x768,AMD Ryzen 7,16,1TB HDD,AMD Radeon Graphics,Windows 11,3.03,65208
+HP,Netbook,12.1,1366x768,Intel Core i7,16,256GB SSD,Nvidia GeForce RTX 3070,Linux,2.1,72743
+Lenovo,Notebook,16.7,IPS Panel Full HD 1920x1080,Intel Core i7,64,512GB SSD,Nvidia GeForce RTX 3060,No OS,1.78,122413
+HP,Workstation,14.7,1366x768,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.78,53865
+Acer,Notebook,16.3,Full HD 1920x1080,AMD Ryzen 5,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.26,60998
+Acer,Netbook,14.2,4K Ultra HD 3840x2160,Intel Core i5,8,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.83,54314
+Acer,Gaming,15.3,IPS Panel Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,1.96,76572
+HP,Gaming,14.6,1366x768,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,2.56,141303
+Lenovo,Gaming,15.8,IPS Panel Full HD 1920x1080,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.02,95326
+Acer,Netbook,12.1,1366x768,Intel Celeron,64,512GB SSD,AMD Radeon Graphics,No OS,1.83,97097
+Asus,Gaming,11.9,IPS Panel Full HD 1920x1080,Intel Core i7,4,1TB HDD,Intel Iris Xe Graphics,No OS,1.16,70372
+MSI,2 in 1 Convertible,13.0,4K Ultra HD 3840x2160,AMD Ryzen 7,16,1TB SSD,Intel Iris Xe Graphics,Linux,1.11,67725
+HP,Workstation,12.5,4K Ultra HD 3840x2160,Intel Core i3,4,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.65,44756
+HP,Notebook,16.6,Full HD 1920x1080,AMD Ryzen 7,4,1TB SSD,Nvidia GeForce RTX 3070,macOS,2.08,66664
+Lenovo,Notebook,12.8,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,3.14,39863
+HP,Netbook,17.2,1366x768,Intel Core i5,16,512GB SSD,Nvidia GeForce RTX 3070,macOS,3.02,66726
+HP,Gaming,13.5,4K Ultra HD 3840x2160,Intel Celeron,4,1TB HDD,AMD Radeon Graphics,Windows 11,1.74,52352
+Acer,Gaming,12.6,IPS Panel Full HD 1920x1080,Intel Core i7,32,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.69,107065
+Lenovo,Ultrabook,16.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,1.65,60539
+Acer,Workstation,15.4,IPS Panel Full HD 1920x1080,Intel Core i3,32,1TB SSD,AMD Radeon Graphics,Windows 11,1.91,70256
+MSI,2 in 1 Convertible,14.4,Full HD 1920x1080,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3060,No OS,2.3,61645
+MSI,Notebook,14.8,IPS Panel Full HD 1920x1080,Intel Core i7,4,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.15,57556
+Acer,Ultrabook,15.7,Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.62,103349
+MSI,Ultrabook,12.9,Full HD 1920x1080,Intel Core i3,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.41,46784
+Lenovo,Netbook,17.3,1366x768,Intel Celeron,32,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.13,65117
+Apple,Notebook,17.2,IPS Panel Full HD 1920x1080,Intel Celeron,8,512GB SSD,AMD Radeon Graphics,Windows 11,1.47,58820
+Acer,Netbook,15.3,IPS Panel Full HD 1920x1080,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,2.79,59633
+Asus,2 in 1 Convertible,12.7,4K Ultra HD 3840x2160,Intel Core i5,16,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.68,66547
+Asus,Ultrabook,15.5,1366x768,Intel Celeron,16,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,2.22,64099
+HP,Ultrabook,12.0,4K Ultra HD 3840x2160,AMD Ryzen 7,32,512GB SSD,AMD Radeon Graphics,Windows 11,2.52,83993
+MSI,Workstation,11.8,1366x768,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce GTX 1650,macOS,3.23,83757
+Asus,2 in 1 Convertible,13.1,IPS Panel Full HD 1920x1080,Intel Core i3,16,1TB HDD,Intel Iris Xe Graphics,Windows 10,3.23,50440
+HP,Ultrabook,14.2,Full HD 1920x1080,AMD Ryzen 5,32,1TB HDD,Nvidia GeForce GTX 1650,Linux,2.89,73206
+Apple,2 in 1 Convertible,16.5,Full HD 1920x1080,Intel Core i3,8,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.18,73925
+Lenovo,Notebook,15.7,Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,Intel Iris Xe Graphics,Windows 10,2.48,106410
+Lenovo,Gaming,15.8,Full HD 1920x1080,Intel Core i5,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,2.99,125072
+Lenovo,Ultrabook,14.0,Full HD 1920x1080,Intel Core i7,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,1.14,61289
+Asus,Workstation,13.6,4K Ultra HD 3840x2160,Intel Core i3,64,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.42,107426
+Apple,Notebook,13.7,1366x768,Intel Core i3,4,512GB SSD,AMD Radeon Graphics,Linux,3.16,59042
+Asus,2 in 1 Convertible,17.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,Nvidia GeForce GTX 1650,macOS,2.24,51734
+MSI,Netbook,11.8,4K Ultra HD 3840x2160,Intel Core i5,32,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.11,86034
+Asus,Notebook,16.5,1366x768,Intel Core i5,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,1.13,64874
+Apple,Ultrabook,14.9,Full HD 1920x1080,AMD Ryzen 5,16,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.1,74321
+Apple,2 in 1 Convertible,14.1,1366x768,Intel Core i5,32,1TB SSD,Nvidia GeForce RTX 3060,No OS,1.47,110458
+MSI,Gaming,15.7,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,2.69,81292
+Apple,Notebook,14.4,Full HD 1920x1080,AMD Ryzen 7,32,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.8,101807
+Apple,Ultrabook,16.6,Full HD 1920x1080,Intel Celeron,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.53,132911
+Lenovo,Workstation,16.7,Full HD 1920x1080,Intel Core i7,8,256GB SSD,Intel Iris Xe Graphics,No OS,3.23,57566
+MSI,Netbook,14.0,IPS Panel Full HD 1920x1080,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.16,50503
+Dell,2 in 1 Convertible,13.2,Full HD 1920x1080,Intel Core i7,32,256GB SSD,Intel Iris Xe Graphics,Windows 10,1.44,80371
+Dell,Notebook,15.0,IPS Panel Full HD 1920x1080,Intel Core i3,32,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.93,69684
+Apple,Notebook,16.8,Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,3.0,90404
+Dell,Gaming,12.8,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.63,121450
+Dell,Gaming,15.2,1366x768,Intel Celeron,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,3.15,68789
+Apple,Workstation,15.2,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD,AMD Radeon Graphics,Windows 11,2.87,76174
+Dell,Netbook,15.8,1366x768,Intel Celeron,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,3.22,103767
+Asus,Workstation,12.3,1366x768,AMD Ryzen 7,4,1TB HDD,Intel Iris Xe Graphics,Windows 11,2.14,49240
+HP,Ultrabook,15.7,Full HD 1920x1080,Intel Core i7,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.89,70791
+MSI,Ultrabook,16.8,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,256GB SSD,AMD Radeon Graphics,macOS,3.5,57455
+HP,Workstation,12.6,4K Ultra HD 3840x2160,Intel Core i5,32,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.84,74825
+Apple,Netbook,13.0,Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.37,147001
+Lenovo,Workstation,17.1,Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.34,63365
+MSI,Netbook,12.6,Full HD 1920x1080,AMD Ryzen 7,4,1TB HDD,AMD Radeon Graphics,Windows 10,2.51,50068
+Apple,Netbook,16.5,1366x768,AMD Ryzen 7,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,1.52,80198
+Lenovo,2 in 1 Convertible,14.4,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce RTX 3070,macOS,3.41,116313
+HP,Netbook,13.0,IPS Panel Full HD 1920x1080,Intel Core i3,32,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.52,67313
+Apple,Gaming,16.6,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.53,112128
+MSI,Netbook,14.1,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB SSD,AMD Radeon Graphics,Linux,3.3,109268
+MSI,Netbook,14.5,IPS Panel Full HD 1920x1080,AMD Ryzen 7,32,512GB SSD,AMD Radeon Graphics,Linux,2.22,82860
+Acer,Netbook,13.6,Full HD 1920x1080,Intel Core i5,4,1TB HDD,Nvidia GeForce RTX 3060,No OS,1.25,56692
+Asus,Ultrabook,15.0,Full HD 1920x1080,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,2.54,50813
+Dell,Gaming,12.5,1366x768,Intel Celeron,8,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.54,66386
+Lenovo,Gaming,13.8,Full HD 1920x1080,AMD Ryzen 5,64,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.25,131572
+Acer,Workstation,17.1,Full HD 1920x1080,Intel Core i3,16,1TB HDD,Intel Iris Xe Graphics,Linux,3.43,51787
+Dell,2 in 1 Convertible,13.1,Full HD 1920x1080,Intel Core i7,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.41,66566
+Dell,Netbook,15.3,Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,AMD Radeon Graphics,Windows 10,2.44,53284
+Apple,Notebook,13.5,1366x768,Intel Core i3,8,1TB SSD,Nvidia GeForce RTX 3070,macOS,2.35,76084
+Dell,2 in 1 Convertible,16.0,Full HD 1920x1080,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce RTX 3060,Linux,2.57,86694
+Asus,2 in 1 Convertible,12.3,4K Ultra HD 3840x2160,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3070,No OS,1.73,63076
+MSI,Gaming,17.1,4K Ultra HD 3840x2160,AMD Ryzen 5,8,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.79,67219
+Acer,2 in 1 Convertible,14.2,4K Ultra HD 3840x2160,Intel Core i5,16,1TB HDD,Nvidia GeForce GTX 1650,Linux,2.33,60603
+Dell,Netbook,12.9,4K Ultra HD 3840x2160,AMD Ryzen 7,32,256GB SSD,AMD Radeon Graphics,No OS,3.04,79345
+Apple,Netbook,12.0,Full HD 1920x1080,Intel Core i7,8,512GB SSD,Intel Iris Xe Graphics,Windows 10,1.22,72361
+Asus,Ultrabook,12.6,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.55,43380
+HP,Netbook,14.6,Full HD 1920x1080,Intel Core i3,32,512GB SSD,Nvidia GeForce RTX 3070,No OS,3.04,79260
+MSI,Netbook,13.5,1366x768,Intel Core i5,64,1TB HDD,Nvidia GeForce RTX 3060,No OS,1.48,111412
+MSI,Gaming,16.3,4K Ultra HD 3840x2160,Intel Core i3,32,512GB SSD,AMD Radeon Graphics,macOS,1.14,84994
+Acer,Netbook,14.1,IPS Panel Full HD 1920x1080,Intel Core i7,16,256GB SSD,Intel Iris Xe Graphics,Linux,1.85,68429
+MSI,Ultrabook,13.0,4K Ultra HD 3840x2160,Intel Core i7,64,256GB SSD,AMD Radeon Graphics,macOS,2.51,114382
+Dell,Notebook,15.1,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.43,48747
+Apple,Gaming,15.6,Full HD 1920x1080,Intel Core i7,32,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.12,130110
+MSI,Notebook,12.6,4K Ultra HD 3840x2160,Intel Core i3,16,1TB HDD,Nvidia GeForce RTX 3070,macOS,2.43,60222
+MSI,Gaming,12.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3070,Linux,2.54,137916
+HP,Workstation,11.8,Full HD 1920x1080,AMD Ryzen 7,32,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,1.76,98479
+HP,2 in 1 Convertible,15.8,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.06,60479
+Lenovo,Workstation,15.4,1366x768,Intel Celeron,32,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.97,74398
+Asus,Netbook,14.3,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,3.36,46045
+Dell,Notebook,16.4,4K Ultra HD 3840x2160,Intel Core i3,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,3.17,66645
+MSI,Netbook,16.2,1366x768,Intel Core i7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,2.45,127392
+MSI,2 in 1 Convertible,14.9,1366x768,Intel Core i3,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,2.08,101531
+Apple,Gaming,16.5,1366x768,Intel Core i5,32,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.9,120065
+Lenovo,2 in 1 Convertible,12.8,Full HD 1920x1080,Intel Celeron,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.4,100925
+Asus,Ultrabook,12.2,Full HD 1920x1080,Intel Core i7,8,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,1.36,68779
+Lenovo,2 in 1 Convertible,13.1,Full HD 1920x1080,Intel Core i5,32,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.75,76228
+Acer,Ultrabook,11.9,1366x768,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3060,macOS,1.72,59073
+Asus,2 in 1 Convertible,14.6,Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,AMD Radeon Graphics,Windows 11,1.71,56396
+MSI,Ultrabook,16.9,1366x768,AMD Ryzen 5,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 10,3.5,63572
+MSI,Notebook,11.8,Full HD 1920x1080,AMD Ryzen 7,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.55,83198
+Asus,Netbook,12.3,Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3070,No OS,1.46,120783
+MSI,Netbook,14.2,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB SSD,Nvidia GeForce RTX 3060,macOS,1.34,54399
+Dell,Workstation,16.9,4K Ultra HD 3840x2160,Intel Core i5,16,512GB SSD,AMD Radeon Graphics,Windows 11,2.49,58088
+Asus,Netbook,13.4,1366x768,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.61,91149
+Lenovo,Gaming,14.5,IPS Panel Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 10,1.98,97444
+Asus,2 in 1 Convertible,11.8,Full HD 1920x1080,Intel Core i5,4,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.38,61490
+MSI,Workstation,12.4,1366x768,Intel Core i7,4,1TB HDD,AMD Radeon Graphics,Windows 10,2.99,52091
+Dell,Gaming,17.2,Full HD 1920x1080,Intel Core i5,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 10,3.06,71512
+Dell,Gaming,17.1,4K Ultra HD 3840x2160,Intel Core i5,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.4,65416
+Acer,Ultrabook,11.6,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3070,macOS,3.08,61861
+Lenovo,Netbook,17.0,4K Ultra HD 3840x2160,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,2.46,120455
+HP,Notebook,15.2,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,Nvidia GeForce GTX 1650,macOS,1.53,56028
+HP,Notebook,16.5,Full HD 1920x1080,Intel Core i5,4,1TB HDD,Nvidia GeForce RTX 3070,Linux,1.34,54545
+Asus,Workstation,14.2,4K Ultra HD 3840x2160,Intel Core i3,64,1TB HDD,Nvidia GeForce GTX 1650,Linux,1.23,98914
+Acer,Notebook,14.5,4K Ultra HD 3840x2160,Intel Core i3,4,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.7,48240
+Apple,2 in 1 Convertible,14.4,Full HD 1920x1080,Intel Core i7,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,3.04,83879
+Asus,Notebook,15.4,4K Ultra HD 3840x2160,Intel Core i7,16,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.32,66698
+Acer,Workstation,12.4,1366x768,AMD Ryzen 5,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,1.23,77090
+Lenovo,Notebook,11.8,IPS Panel Full HD 1920x1080,Intel Core i5,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.39,50577
+Lenovo,2 in 1 Convertible,13.4,IPS Panel Full HD 1920x1080,Intel Core i7,8,1TB SSD,Nvidia GeForce RTX 3070,Linux,3.35,70916
+Lenovo,Ultrabook,15.6,IPS Panel Full HD 1920x1080,Intel Core i7,64,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.53,125578
+Lenovo,Workstation,12.8,1366x768,Intel Celeron,4,1TB HDD,Nvidia GeForce RTX 3060,Linux,3.04,43798
+Lenovo,Ultrabook,15.4,IPS Panel Full HD 1920x1080,Intel Core i5,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,3.02,61454
+Acer,Ultrabook,17.1,Full HD 1920x1080,AMD Ryzen 5,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,3.34,79614
+Acer,Ultrabook,12.1,4K Ultra HD 3840x2160,Intel Core i7,8,256GB SSD,Nvidia GeForce GTX 1650,No OS,2.95,60058
+Dell,Gaming,15.4,1366x768,AMD Ryzen 5,16,512GB SSD,Intel Iris Xe Graphics,Windows 10,2.89,70820
+HP,Netbook,14.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD,Nvidia GeForce RTX 3060,No OS,1.66,121062
+MSI,Gaming,16.5,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3070,macOS,1.24,75315
+Lenovo,Netbook,12.6,4K Ultra HD 3840x2160,Intel Core i3,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,2.34,109278
+Apple,Ultrabook,15.5,4K Ultra HD 3840x2160,Intel Core i3,4,1TB HDD,Intel Iris Xe Graphics,macOS,1.4,53392
+MSI,Workstation,16.4,1366x768,AMD Ryzen 5,32,256GB SSD,Intel Iris Xe Graphics,macOS,3.41,74229
+Acer,Netbook,17.0,1366x768,Intel Core i3,32,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.8,67468
+Apple,2 in 1 Convertible,15.5,1366x768,AMD Ryzen 7,16,1TB SSD,AMD Radeon Graphics,Windows 11,3.15,94597
+Apple,2 in 1 Convertible,14.4,Full HD 1920x1080,Intel Core i5,32,256GB SSD,AMD Radeon Graphics,Windows 10,2.03,96097
+Apple,Notebook,15.1,Full HD 1920x1080,Intel Core i3,4,256GB SSD,Nvidia GeForce GTX 1650,No OS,1.88,62504
+Dell,Netbook,16.6,1366x768,Intel Core i3,16,512GB SSD,AMD Radeon Graphics,macOS,3.34,50911
+Acer,Workstation,14.9,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,1TB HDD,Nvidia GeForce RTX 3060,Linux,1.97,60119
+Apple,Gaming,11.8,4K Ultra HD 3840x2160,AMD Ryzen 7,32,256GB SSD,AMD Radeon Graphics,Linux,2.04,116707
+Lenovo,Ultrabook,16.9,4K Ultra HD 3840x2160,Intel Core i5,16,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.35,64366
+Asus,Notebook,15.5,Full HD 1920x1080,AMD Ryzen 5,4,1TB HDD,AMD Radeon Graphics,Windows 10,2.71,43628
+Apple,2 in 1 Convertible,15.5,4K Ultra HD 3840x2160,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.79,135900
+Dell,Gaming,12.8,IPS Panel Full HD 1920x1080,Intel Celeron,64,256GB SSD,Intel Iris Xe Graphics,Windows 10,2.51,115593
+MSI,Gaming,15.4,4K Ultra HD 3840x2160,AMD Ryzen 7,4,1TB HDD,Nvidia GeForce RTX 3060,macOS,2.52,77414
+Acer,Ultrabook,13.8,Full HD 1920x1080,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.83,56151
+Dell,Netbook,15.3,Full HD 1920x1080,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,2.89,128920
+Apple,2 in 1 Convertible,12.2,IPS Panel Full HD 1920x1080,Intel Core i5,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,2.33,81917
+Acer,Workstation,15.3,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,1TB SSD,Intel Iris Xe Graphics,No OS,1.89,116903
+Asus,Gaming,17.3,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD,Intel Iris Xe Graphics,Windows 11,3.11,62461
+Apple,Ultrabook,11.9,4K Ultra HD 3840x2160,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3060,No OS,1.84,101531
+Dell,Workstation,17.2,Full HD 1920x1080,Intel Core i7,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.32,57813
+HP,Netbook,13.9,IPS Panel Full HD 1920x1080,Intel Core i3,32,1TB SSD,Nvidia GeForce RTX 3060,No OS,2.06,82173
+Lenovo,2 in 1 Convertible,16.6,IPS Panel Full HD 1920x1080,Intel Celeron,32,1TB HDD,AMD Radeon Graphics,No OS,3.15,63646
+MSI,Netbook,16.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,4,512GB SSD,Nvidia GeForce RTX 3070,No OS,2.14,63734
+Dell,Gaming,14.8,4K Ultra HD 3840x2160,Intel Celeron,64,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.03,130224
+Acer,Workstation,15.8,IPS Panel Full HD 1920x1080,Intel Core i7,16,1TB HDD,Nvidia GeForce RTX 3070,No OS,2.76,73824
+Apple,Workstation,16.6,Full HD 1920x1080,Intel Core i3,32,256GB SSD,Nvidia GeForce GTX 1650,Linux,2.55,86579
+Lenovo,Workstation,13.9,Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,AMD Radeon Graphics,Windows 11,1.36,113792
+Apple,Gaming,13.5,4K Ultra HD 3840x2160,Intel Core i5,16,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.32,95803
+Acer,Gaming,15.4,1366x768,Intel Core i3,32,1TB SSD,AMD Radeon Graphics,Windows 11,2.87,87405
+Apple,Netbook,16.2,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD,AMD Radeon Graphics,Windows 10,3.48,80751
+HP,Notebook,15.9,1366x768,Intel Core i7,64,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.61,125660
+Lenovo,Netbook,16.1,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.99,39619
+Lenovo,2 in 1 Convertible,14.1,4K Ultra HD 3840x2160,Intel Core i3,64,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.64,101733
+Acer,Ultrabook,16.3,Full HD 1920x1080,AMD Ryzen 5,4,1TB HDD,Nvidia GeForce RTX 3060,macOS,3.19,56108
+MSI,Workstation,12.3,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,3.05,63349
+HP,Notebook,14.7,Full HD 1920x1080,Intel Core i5,8,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.66,55807
+Dell,Ultrabook,11.6,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,1TB SSD,Intel Iris Xe Graphics,macOS,1.58,60403
+Apple,Notebook,13.5,4K Ultra HD 3840x2160,Intel Core i5,16,512GB SSD,Intel Iris Xe Graphics,No OS,2.82,79584
+Asus,Netbook,13.7,1366x768,AMD Ryzen 7,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,1.86,85874
+Apple,Gaming,13.9,IPS Panel Full HD 1920x1080,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,1.84,76881
+Apple,Workstation,15.6,1366x768,Intel Core i5,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,1.47,81899
+Dell,Netbook,13.8,IPS Panel Full HD 1920x1080,Intel Core i7,64,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.73,123748
+Apple,Ultrabook,14.2,Full HD 1920x1080,Intel Core i7,64,1TB HDD,AMD Radeon Graphics,Windows 10,2.13,134062
+HP,Ultrabook,13.0,Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3060,macOS,2.86,82127
+HP,Ultrabook,13.7,IPS Panel Full HD 1920x1080,AMD Ryzen 7,4,512GB SSD,Intel Iris Xe Graphics,macOS,1.91,54536
+Lenovo,Ultrabook,12.9,1366x768,AMD Ryzen 5,4,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.89,55354
+Acer,Ultrabook,12.0,4K Ultra HD 3840x2160,AMD Ryzen 5,64,512GB SSD,AMD Radeon Graphics,No OS,1.78,105186
+MSI,Notebook,15.0,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.25,48352
+Asus,Netbook,15.4,Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3060,No OS,1.53,83033
+Apple,Workstation,15.1,4K Ultra HD 3840x2160,Intel Celeron,32,1TB HDD,Intel Iris Xe Graphics,Windows 10,2.27,84720
+Apple,Gaming,14.2,Full HD 1920x1080,Intel Core i7,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,2.79,155916
+Dell,Gaming,13.8,4K Ultra HD 3840x2160,Intel Core i7,64,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.17,130676
+Acer,Netbook,16.5,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3060,No OS,1.12,60090
+HP,Netbook,14.6,Full HD 1920x1080,Intel Core i7,8,1TB SSD,AMD Radeon Graphics,Linux,1.28,60255
+Asus,Gaming,14.3,Full HD 1920x1080,AMD Ryzen 7,4,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.39,69545
+Lenovo,Gaming,11.7,IPS Panel Full HD 1920x1080,Intel Celeron,32,1TB SSD,Nvidia GeForce RTX 3060,Windows 10,3.15,97601
+HP,Notebook,13.5,Full HD 1920x1080,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.11,82022
+Acer,2 in 1 Convertible,13.8,4K Ultra HD 3840x2160,AMD Ryzen 5,64,512GB SSD,Intel Iris Xe Graphics,Linux,3.35,108373
+MSI,Workstation,13.9,4K Ultra HD 3840x2160,Intel Core i7,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Linux,1.36,58593
+Lenovo,Ultrabook,14.9,Full HD 1920x1080,Intel Core i5,32,1TB HDD,AMD Radeon Graphics,Windows 11,3.12,71450
+MSI,2 in 1 Convertible,14.6,4K Ultra HD 3840x2160,Intel Celeron,4,256GB SSD,AMD Radeon Graphics,Linux,2.26,35904
+Dell,Netbook,15.1,1366x768,AMD Ryzen 5,4,256GB SSD,Intel Iris Xe Graphics,Linux,2.68,48121
+Dell,Gaming,16.0,Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3060,No OS,2.33,136777
+Apple,2 in 1 Convertible,16.2,IPS Panel Full HD 1920x1080,AMD Ryzen 7,4,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.24,80214
+MSI,Workstation,15.7,1366x768,Intel Core i3,8,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,3.1,55598
+Acer,Netbook,17.0,Full HD 1920x1080,Intel Core i3,8,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.91,42306
+Asus,Ultrabook,11.7,IPS Panel Full HD 1920x1080,Intel Celeron,16,1TB HDD,AMD Radeon Graphics,Linux,2.26,48521
+Lenovo,Ultrabook,12.7,4K Ultra HD 3840x2160,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.37,123341
+HP,Workstation,11.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,1TB HDD,AMD Radeon Graphics,Windows 11,1.38,63435
+Acer,Workstation,15.3,1366x768,AMD Ryzen 7,8,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,3.02,65895
+Acer,Gaming,16.7,4K Ultra HD 3840x2160,Intel Celeron,16,1TB SSD,AMD Radeon Graphics,No OS,2.37,70662
+Dell,Ultrabook,13.0,Full HD 1920x1080,Intel Core i3,64,256GB SSD,AMD Radeon Graphics,Linux,2.26,97748
+MSI,Netbook,16.9,4K Ultra HD 3840x2160,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.73,119782
+Apple,2 in 1 Convertible,11.9,Full HD 1920x1080,Intel Core i7,4,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,3.16,83266
+Apple,Netbook,16.9,Full HD 1920x1080,AMD Ryzen 5,32,1TB SSD,AMD Radeon Graphics,Linux,2.61,94284
+Lenovo,Notebook,13.6,IPS Panel Full HD 1920x1080,AMD Ryzen 5,4,1TB HDD,AMD Radeon Graphics,Windows 10,2.93,43969
+Dell,Notebook,12.2,IPS Panel Full HD 1920x1080,Intel Core i5,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,2.94,115951
+Acer,Workstation,14.4,IPS Panel Full HD 1920x1080,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.96,60606
+Asus,Gaming,13.1,1366x768,Intel Celeron,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,1.76,70003
+Dell,Notebook,13.2,1366x768,Intel Celeron,4,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,3.02,40669
+Lenovo,Ultrabook,13.4,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,2.01,118237
+Lenovo,Netbook,16.2,1366x768,Intel Core i7,8,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,3.27,68775
+Dell,Netbook,14.7,4K Ultra HD 3840x2160,Intel Core i3,64,1TB SSD,Intel Iris Xe Graphics,Linux,1.27,103137
+Lenovo,Workstation,13.4,4K Ultra HD 3840x2160,Intel Core i3,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.24,56514
+Dell,2 in 1 Convertible,15.1,1366x768,Intel Celeron,64,1TB HDD,Nvidia GeForce GTX 1650,No OS,3.32,99280
+HP,Workstation,15.7,1366x768,Intel Core i7,16,1TB HDD,AMD Radeon Graphics,Linux,2.66,68136
+Dell,2 in 1 Convertible,13.2,4K Ultra HD 3840x2160,Intel Celeron,64,1TB SSD,AMD Radeon Graphics,macOS,2.01,102223
+MSI,Workstation,14.0,Full HD 1920x1080,Intel Core i3,64,1TB HDD,AMD Radeon Graphics,Windows 11,2.91,97810
+Dell,Workstation,12.3,4K Ultra HD 3840x2160,Intel Celeron,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.71,40239
+Lenovo,Workstation,12.6,4K Ultra HD 3840x2160,AMD Ryzen 7,16,1TB HDD,Intel Iris Xe Graphics,No OS,2.37,61960
+MSI,2 in 1 Convertible,15.5,1366x768,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,1.34,82067
+Lenovo,2 in 1 Convertible,12.6,4K Ultra HD 3840x2160,AMD Ryzen 5,4,512GB SSD,AMD Radeon Graphics,Windows 10,3.05,48803
+Apple,Workstation,14.6,1366x768,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,3.18,97940
+Apple,Notebook,15.6,1366x768,AMD Ryzen 5,8,256GB SSD,AMD Radeon Graphics,Windows 10,1.51,68383
+MSI,Gaming,12.2,IPS Panel Full HD 1920x1080,Intel Core i7,32,256GB SSD,Nvidia GeForce RTX 3070,No OS,3.14,105702
+HP,Gaming,14.8,4K Ultra HD 3840x2160,Intel Core i3,64,256GB SSD,AMD Radeon Graphics,Windows 10,3.21,113717
+Apple,Gaming,13.1,Full HD 1920x1080,Intel Core i5,32,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.42,112181
+Dell,2 in 1 Convertible,17.1,IPS Panel Full HD 1920x1080,Intel Core i5,4,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.67,50321
+Lenovo,2 in 1 Convertible,14.4,1366x768,Intel Core i3,4,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.02,43834
+Apple,Notebook,16.2,1366x768,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.78,108924
+Apple,Gaming,14.7,Full HD 1920x1080,Intel Celeron,4,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.83,78072
+HP,Gaming,11.8,1366x768,Intel Core i7,4,512GB SSD,Nvidia GeForce GTX 1650,Linux,3.17,64096
+MSI,Workstation,15.2,4K Ultra HD 3840x2160,Intel Core i7,32,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.67,88772
+MSI,2 in 1 Convertible,17.0,IPS Panel Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,2.33,62407
+Acer,Gaming,15.0,1366x768,Intel Core i5,16,256GB SSD,Nvidia GeForce RTX 3070,No OS,1.48,82737
+HP,Netbook,16.3,1366x768,Intel Celeron,8,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,1.23,47679
+Dell,Notebook,16.6,Full HD 1920x1080,Intel Core i7,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.17,55242
+MSI,Netbook,12.9,4K Ultra HD 3840x2160,Intel Core i7,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.22,81333
+Lenovo,Netbook,12.8,1366x768,AMD Ryzen 7,4,512GB SSD,Intel Iris Xe Graphics,Windows 10,2.47,52429
+HP,Notebook,15.1,Full HD 1920x1080,AMD Ryzen 7,64,1TB SSD,AMD Radeon Graphics,Windows 10,2.02,114598
+Apple,Netbook,13.9,1366x768,Intel Core i7,4,1TB SSD,Intel Iris Xe Graphics,No OS,2.92,74691
+Lenovo,Gaming,16.4,Full HD 1920x1080,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.83,68516
+Lenovo,2 in 1 Convertible,16.7,Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce RTX 3060,macOS,2.52,67385
+Apple,Notebook,13.6,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB HDD,AMD Radeon Graphics,macOS,2.39,94381
+HP,Workstation,13.0,1366x768,Intel Celeron,4,1TB SSD,Nvidia GeForce RTX 3060,macOS,1.11,48883
+Apple,Netbook,16.0,4K Ultra HD 3840x2160,Intel Core i7,16,1TB SSD,Nvidia GeForce RTX 3070,No OS,1.27,101837
+Acer,Notebook,13.2,Full HD 1920x1080,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.8,68698
+Lenovo,Ultrabook,16.3,IPS Panel Full HD 1920x1080,Intel Core i7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Linux,3.22,79547
+Asus,Ultrabook,14.0,1366x768,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.45,64827
+Asus,2 in 1 Convertible,15.4,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.81,77047
+Dell,Gaming,12.1,1366x768,Intel Core i7,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,3.44,83618
+MSI,2 in 1 Convertible,15.2,4K Ultra HD 3840x2160,Intel Core i7,4,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,3.0,52801
+Apple,2 in 1 Convertible,14.2,4K Ultra HD 3840x2160,Intel Core i5,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,1.68,82684
+Apple,2 in 1 Convertible,14.9,4K Ultra HD 3840x2160,Intel Core i3,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,3.28,122098
+Dell,2 in 1 Convertible,12.6,4K Ultra HD 3840x2160,Intel Celeron,64,256GB SSD,Nvidia GeForce RTX 3070,macOS,1.32,110368
+Dell,Workstation,15.8,4K Ultra HD 3840x2160,Intel Core i7,64,1TB HDD,Intel Iris Xe Graphics,Windows 11,2.22,111866
+Dell,Workstation,16.5,IPS Panel Full HD 1920x1080,Intel Core i5,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.23,55547
+Lenovo,Notebook,12.8,4K Ultra HD 3840x2160,AMD Ryzen 5,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,No OS,2.64,111235
+Acer,Ultrabook,12.1,Full HD 1920x1080,Intel Celeron,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.09,96566
+Apple,2 in 1 Convertible,11.7,Full HD 1920x1080,Intel Core i7,16,256GB SSD,Nvidia GeForce RTX 3060,macOS,1.8,92505
+Lenovo,Notebook,15.3,IPS Panel Full HD 1920x1080,Intel Core i7,4,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.0,60992
+Dell,Ultrabook,15.1,1366x768,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.32,60485
+Apple,Netbook,14.7,Full HD 1920x1080,Intel Core i3,16,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.87,81680
+Lenovo,Gaming,12.9,1366x768,Intel Core i7,16,256GB SSD,Intel Iris Xe Graphics,Windows 10,3.43,79720
+Acer,Workstation,13.8,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce RTX 3060,No OS,3.34,69501
+Lenovo,Netbook,15.0,1366x768,Intel Core i7,4,512GB SSD,AMD Radeon Graphics,Windows 11,3.19,55353
+Acer,Ultrabook,14.4,1366x768,AMD Ryzen 5,64,256GB SSD,Nvidia GeForce GTX 1650,macOS,2.11,105721
+Dell,Netbook,17.2,1366x768,Intel Celeron,16,1TB SSD,AMD Radeon Graphics,Linux,2.76,56470
+Acer,Gaming,12.4,1366x768,Intel Celeron,8,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,3.27,58991
+Apple,Ultrabook,15.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,3.14,96800
+Dell,Netbook,13.9,Full HD 1920x1080,AMD Ryzen 7,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,macOS,2.09,96712
+Apple,Workstation,14.0,4K Ultra HD 3840x2160,AMD Ryzen 5,16,1TB SSD,Nvidia GeForce GTX 1650,Linux,1.37,81180
+Asus,Workstation,15.7,1366x768,Intel Core i3,4,512GB SSD,Intel Iris Xe Graphics,Windows 10,1.28,38641
+HP,Notebook,15.5,Full HD 1920x1080,Intel Core i7,16,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,2.48,76968
+Acer,Netbook,17.3,Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 10,2.64,86262
+HP,2 in 1 Convertible,12.3,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,1TB SSD,AMD Radeon Graphics,Linux,3.14,60702
+HP,Netbook,12.2,Full HD 1920x1080,AMD Ryzen 5,64,256GB SSD,AMD Radeon Graphics,No OS,1.8,108347
+Acer,Ultrabook,15.7,IPS Panel Full HD 1920x1080,Intel Core i7,16,1TB SSD,Nvidia GeForce RTX 3060,No OS,1.5,77898
+Dell,Ultrabook,14.9,1366x768,Intel Core i7,32,512GB SSD,AMD Radeon Graphics,macOS,2.01,80669
+Asus,Netbook,13.2,1366x768,Intel Core i3,32,256GB SSD,Nvidia GeForce RTX 3070,Linux,1.95,75507
+Apple,Gaming,12.1,4K Ultra HD 3840x2160,Intel Core i5,8,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,1.42,94792
+Lenovo,Workstation,12.1,4K Ultra HD 3840x2160,AMD Ryzen 7,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.71,55639
+Apple,Ultrabook,16.7,4K Ultra HD 3840x2160,AMD Ryzen 7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,2.32,98593
+Lenovo,Workstation,12.7,Full HD 1920x1080,Intel Core i5,32,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.83,86963
+Apple,Ultrabook,13.4,1366x768,Intel Core i7,8,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.95,78880
+Acer,Notebook,12.9,IPS Panel Full HD 1920x1080,Intel Core i3,64,1TB HDD,Nvidia GeForce RTX 3060,No OS,1.88,103529
+Asus,2 in 1 Convertible,13.6,4K Ultra HD 3840x2160,Intel Core i3,32,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.23,77494
+Lenovo,Ultrabook,12.0,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 10,3.21,74462
+MSI,Workstation,14.6,IPS Panel Full HD 1920x1080,Intel Core i3,4,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.2,41472
+Dell,Notebook,12.0,4K Ultra HD 3840x2160,Intel Celeron,4,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,3.03,35766
+Apple,Ultrabook,16.2,1366x768,Intel Core i5,32,1TB SSD,Nvidia GeForce RTX 3070,macOS,1.99,108989
+Apple,Gaming,12.9,4K Ultra HD 3840x2160,Intel Core i7,32,512GB SSD,Intel Iris Xe Graphics,No OS,3.15,117601
+Lenovo,2 in 1 Convertible,14.7,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,3.03,63938
+Dell,Ultrabook,16.6,4K Ultra HD 3840x2160,Intel Core i5,8,512GB SSD,Intel Iris Xe Graphics,Windows 10,1.94,45979
+Dell,Notebook,15.3,IPS Panel Full HD 1920x1080,AMD Ryzen 5,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Linux,2.77,90225
+Acer,Gaming,14.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,1.48,93464
+MSI,Netbook,13.4,4K Ultra HD 3840x2160,Intel Core i3,16,1TB SSD,Nvidia GeForce RTX 3070,No OS,3.25,62513
+Acer,Notebook,13.5,Full HD 1920x1080,AMD Ryzen 5,32,256GB SSD,AMD Radeon Graphics,macOS,2.07,73456
+Acer,Notebook,15.4,4K Ultra HD 3840x2160,Intel Core i3,4,1TB SSD,AMD Radeon Graphics,Windows 10,2.19,39400
+Acer,Gaming,17.3,Full HD 1920x1080,Intel Celeron,8,256GB SSD,AMD Radeon Graphics,macOS,2.79,56771
+Acer,Notebook,15.4,IPS Panel Full HD 1920x1080,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3070,Linux,3.07,65840
+Acer,Gaming,14.8,IPS Panel Full HD 1920x1080,Intel Core i7,4,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.67,69360
+Asus,Ultrabook,15.8,Full HD 1920x1080,Intel Core i7,32,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,2.69,96179
+Dell,Gaming,14.3,IPS Panel Full HD 1920x1080,Intel Core i3,8,256GB SSD,Intel Iris Xe Graphics,No OS,2.04,57486
+Acer,Gaming,11.9,Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.98,102999
+Dell,2 in 1 Convertible,14.8,Full HD 1920x1080,Intel Core i7,32,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.76,88903
+Dell,Gaming,17.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce RTX 3060,Linux,2.03,83382
+HP,Gaming,12.6,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3060,macOS,1.93,63054
+Asus,Netbook,15.5,Full HD 1920x1080,Intel Celeron,32,256GB SSD,Nvidia GeForce RTX 3060,Linux,3.11,78197
+Acer,Ultrabook,12.7,4K Ultra HD 3840x2160,AMD Ryzen 5,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.34,121399
+Apple,2 in 1 Convertible,14.7,4K Ultra HD 3840x2160,Intel Celeron,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,2.72,62990
+Lenovo,Netbook,12.2,IPS Panel Full HD 1920x1080,Intel Core i3,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,1.7,45751
+MSI,Workstation,14.2,1366x768,Intel Core i3,16,512GB SSD,Intel Iris Xe Graphics,Linux,1.14,48318
+Apple,Ultrabook,15.9,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.5,77361
+Asus,Ultrabook,13.6,1366x768,Intel Core i3,8,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.56,48956
+Lenovo,Workstation,15.4,Full HD 1920x1080,Intel Core i3,4,512GB SSD,Intel Iris Xe Graphics,macOS,2.8,41026
+Asus,Gaming,16.1,Full HD 1920x1080,Intel Core i5,8,512GB SSD,AMD Radeon Graphics,Windows 10,1.15,66588
+Dell,Netbook,16.9,Full HD 1920x1080,Intel Core i7,32,256GB SSD,Nvidia GeForce RTX 3060,Linux,1.19,91231
+Lenovo,Notebook,12.9,Full HD 1920x1080,AMD Ryzen 7,8,1TB HDD,Nvidia GeForce RTX 3060,macOS,3.27,65972
+Dell,2 in 1 Convertible,13.9,4K Ultra HD 3840x2160,AMD Ryzen 7,16,512GB SSD,Intel Iris Xe Graphics,Linux,1.28,65239
+Apple,Notebook,12.5,4K Ultra HD 3840x2160,AMD Ryzen 7,16,1TB HDD,Nvidia GeForce GTX 1650,macOS,3.25,86386
+Apple,Workstation,17.3,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,AMD Radeon Graphics,No OS,1.65,123322
+Lenovo,Ultrabook,16.9,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,2.88,55847
+Lenovo,Ultrabook,14.7,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3060,No OS,1.84,51941
+Acer,2 in 1 Convertible,16.4,Full HD 1920x1080,Intel Core i7,16,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,3.16,76641
+Asus,Ultrabook,14.6,1366x768,AMD Ryzen 5,4,256GB SSD,Nvidia GeForce GTX 1650,macOS,2.78,47853
+Acer,Ultrabook,15.2,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.06,62501
+Asus,2 in 1 Convertible,12.1,IPS Panel Full HD 1920x1080,Intel Core i3,32,256GB SSD,Intel Iris Xe Graphics,Linux,1.28,66381
+Acer,Netbook,15.9,1366x768,Intel Core i5,4,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.86,58423
+Dell,Netbook,12.3,Full HD 1920x1080,Intel Core i3,64,1TB HDD,AMD Radeon Graphics,Linux,2.58,96001
+Lenovo,2 in 1 Convertible,16.3,Full HD 1920x1080,Intel Core i3,32,256GB SSD,Nvidia GeForce RTX 3070,Linux,1.11,77044
+Apple,Workstation,16.1,Full HD 1920x1080,Intel Core i5,8,1TB SSD,AMD Radeon Graphics,Linux,1.12,72974
+Asus,Ultrabook,15.6,Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,3.04,71518
+Asus,Ultrabook,11.8,Full HD 1920x1080,AMD Ryzen 7,8,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.72,69862
+Apple,Workstation,13.3,IPS Panel Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.63,107926
+Acer,Netbook,13.1,Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,2.19,84751
+Asus,Gaming,13.7,IPS Panel Full HD 1920x1080,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce RTX 3070,macOS,3.17,104194
+MSI,Gaming,12.1,Full HD 1920x1080,Intel Celeron,4,512GB SSD,Nvidia GeForce RTX 3060,Linux,3.3,62441
+Dell,Gaming,16.9,4K Ultra HD 3840x2160,AMD Ryzen 5,4,512GB SSD,AMD Radeon Graphics,Windows 11,3.49,65071
+Lenovo,Netbook,14.8,4K Ultra HD 3840x2160,Intel Core i3,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,1.47,47861
+Apple,Netbook,13.3,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,3.17,93957
+Lenovo,Workstation,13.9,4K Ultra HD 3840x2160,Intel Core i3,8,1TB HDD,Nvidia GeForce GTX 1650,macOS,1.74,40500
+MSI,Ultrabook,14.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.52,110484
+Asus,Workstation,15.0,IPS Panel Full HD 1920x1080,Intel Core i7,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.31,63944
+Asus,Workstation,14.5,1366x768,Intel Celeron,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.14,67115
+MSI,Netbook,16.8,Full HD 1920x1080,Intel Core i7,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,3.34,55954
+Apple,Gaming,14.4,4K Ultra HD 3840x2160,AMD Ryzen 5,32,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.29,108724
+Dell,Notebook,17.3,IPS Panel Full HD 1920x1080,Intel Core i7,64,1TB SSD,Nvidia GeForce RTX 3060,Windows 10,2.75,127690
+HP,Ultrabook,16.5,Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD,Intel Iris Xe Graphics,macOS,2.98,116027
+Apple,Netbook,12.8,Full HD 1920x1080,Intel Celeron,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,3.01,60597
+HP,Gaming,16.9,IPS Panel Full HD 1920x1080,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce RTX 3060,Linux,1.43,100388
+MSI,Notebook,12.3,4K Ultra HD 3840x2160,Intel Celeron,64,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.17,110645
+Acer,Notebook,16.3,1366x768,Intel Core i3,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,3.09,43912
+HP,Netbook,13.8,Full HD 1920x1080,Intel Core i7,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,1.83,72185
+Dell,2 in 1 Convertible,16.6,1366x768,Intel Celeron,32,512GB SSD,AMD Radeon Graphics,Linux,2.22,66991
+Acer,Ultrabook,16.5,4K Ultra HD 3840x2160,Intel Core i5,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.75,53760
+HP,Notebook,16.2,4K Ultra HD 3840x2160,Intel Core i7,64,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.21,123469
+MSI,Netbook,16.1,1366x768,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.23,45627
+Acer,Netbook,13.3,4K Ultra HD 3840x2160,Intel Celeron,8,1TB HDD,Intel Iris Xe Graphics,Windows 11,2.19,38192
+MSI,Gaming,12.1,Full HD 1920x1080,AMD Ryzen 5,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,2.43,118494
+HP,2 in 1 Convertible,13.9,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.07,49485
+MSI,Ultrabook,12.6,4K Ultra HD 3840x2160,Intel Core i5,16,1TB HDD,AMD Radeon Graphics,No OS,2.2,57246
+Dell,Workstation,15.6,1366x768,Intel Celeron,32,256GB SSD,AMD Radeon Graphics,Linux,1.14,66754
+HP,Gaming,13.6,Full HD 1920x1080,AMD Ryzen 7,32,1TB HDD,Nvidia GeForce RTX 3060,Linux,1.78,105191
+HP,Notebook,17.2,4K Ultra HD 3840x2160,Intel Core i7,16,512GB SSD,Nvidia GeForce RTX 3070,Linux,2.15,73751
+HP,Notebook,15.3,Full HD 1920x1080,AMD Ryzen 5,8,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.62,60126
+Apple,Gaming,16.3,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,2.18,163472
+Apple,Netbook,12.4,IPS Panel Full HD 1920x1080,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,1.91,97600
+Apple,Notebook,16.5,4K Ultra HD 3840x2160,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.03,70292
+Dell,2 in 1 Convertible,16.9,1366x768,Intel Core i3,16,1TB SSD,Intel Iris Xe Graphics,Linux,1.68,53416
+Acer,Ultrabook,14.4,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,3.32,44658
+MSI,2 in 1 Convertible,15.1,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,AMD Radeon Graphics,Windows 10,2.35,48677
+Asus,Notebook,16.0,Full HD 1920x1080,AMD Ryzen 7,4,512GB SSD,Nvidia GeForce GTX 1650,macOS,1.13,54025
+HP,Workstation,12.6,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB HDD,Intel Iris Xe Graphics,macOS,1.15,73521
+MSI,Ultrabook,14.5,1366x768,Intel Core i5,4,1TB HDD,AMD Radeon Graphics,No OS,3.44,43779
+HP,Ultrabook,13.9,IPS Panel Full HD 1920x1080,Intel Core i5,16,256GB SSD,Nvidia GeForce GTX 1650,No OS,1.63,56818
+Dell,Gaming,12.4,1366x768,Intel Core i7,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,3.03,132821
+HP,Gaming,13.7,IPS Panel Full HD 1920x1080,Intel Core i7,64,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,1.24,137465
+Apple,Workstation,12.0,Full HD 1920x1080,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,3.31,80381
+Asus,Netbook,11.7,1366x768,Intel Celeron,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,3.2,101127
+Lenovo,Ultrabook,12.4,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,AMD Radeon Graphics,Windows 10,2.47,109491
+HP,Workstation,17.1,4K Ultra HD 3840x2160,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.12,103557
+MSI,Gaming,14.7,Full HD 1920x1080,Intel Core i7,16,512GB SSD,AMD Radeon Graphics,macOS,1.72,84451
+Apple,Gaming,17.1,4K Ultra HD 3840x2160,Intel Core i5,64,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,2.08,146504
+Lenovo,Ultrabook,14.1,Full HD 1920x1080,Intel Celeron,64,512GB SSD,AMD Radeon Graphics,macOS,2.2,102641
+Asus,2 in 1 Convertible,13.4,1366x768,Intel Core i5,64,1TB SSD,Intel Iris Xe Graphics,Linux,1.81,111329
+Lenovo,Notebook,14.5,1366x768,AMD Ryzen 5,4,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.18,56557
+Apple,Gaming,14.1,Full HD 1920x1080,AMD Ryzen 7,16,1TB SSD,Intel Iris Xe Graphics,Linux,2.52,102165
+Acer,Netbook,12.2,Full HD 1920x1080,Intel Celeron,8,1TB HDD,Nvidia GeForce RTX 3060,No OS,2.36,50289
+Acer,Netbook,15.3,Full HD 1920x1080,Intel Core i7,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,1.78,59974
+Lenovo,Gaming,12.8,1366x768,AMD Ryzen 5,32,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.19,92904
+Dell,2 in 1 Convertible,15.1,IPS Panel Full HD 1920x1080,Intel Core i5,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,3.49,63321
+MSI,2 in 1 Convertible,15.3,4K Ultra HD 3840x2160,Intel Core i5,16,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.26,67413
+MSI,Workstation,12.5,4K Ultra HD 3840x2160,AMD Ryzen 7,32,1TB SSD,AMD Radeon Graphics,Linux,2.91,85499
+Lenovo,Netbook,11.9,1366x768,Intel Core i7,32,256GB SSD,AMD Radeon Graphics,Linux,2.19,82576
+HP,Workstation,16.1,4K Ultra HD 3840x2160,Intel Core i7,32,1TB HDD,AMD Radeon Graphics,Windows 10,1.2,80990
+HP,Netbook,14.2,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3060,macOS,1.84,51371
+MSI,Notebook,11.9,IPS Panel Full HD 1920x1080,Intel Core i7,64,1TB HDD,AMD Radeon Graphics,macOS,1.87,111450
+MSI,Notebook,17.3,4K Ultra HD 3840x2160,AMD Ryzen 7,16,1TB SSD,AMD Radeon Graphics,Windows 11,3.11,69618
+Acer,Ultrabook,11.9,IPS Panel Full HD 1920x1080,Intel Core i3,64,256GB SSD,Nvidia GeForce GTX 1650,No OS,2.67,99326
+Dell,Workstation,15.6,Full HD 1920x1080,Intel Core i3,64,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.76,101077
+Apple,Gaming,17.2,4K Ultra HD 3840x2160,Intel Core i5,32,1TB HDD,AMD Radeon Graphics,macOS,3.42,108833
+HP,Workstation,13.0,1366x768,Intel Core i5,8,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,1.87,62457
+MSI,Gaming,12.4,IPS Panel Full HD 1920x1080,Intel Core i7,4,256GB SSD,AMD Radeon Graphics,Windows 11,3.5,66553
+Acer,2 in 1 Convertible,12.3,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3060,Linux,3.49,53589
+Asus,Workstation,13.3,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB SSD,Nvidia GeForce RTX 3060,Linux,1.56,117603
+Acer,2 in 1 Convertible,12.2,4K Ultra HD 3840x2160,AMD Ryzen 7,8,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.85,68560
+HP,Notebook,15.5,4K Ultra HD 3840x2160,Intel Core i5,32,1TB HDD,AMD Radeon Graphics,macOS,2.27,69090
+HP,Notebook,12.0,1366x768,Intel Celeron,4,1TB HDD,Nvidia GeForce GTX 1650,Linux,2.69,35550
+Acer,Ultrabook,14.5,Full HD 1920x1080,Intel Celeron,32,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.37,79344
+Apple,Workstation,17.3,Full HD 1920x1080,Intel Core i5,4,512GB SSD,AMD Radeon Graphics,No OS,3.43,63786
+Lenovo,2 in 1 Convertible,16.2,1366x768,Intel Core i3,64,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,2.84,98254
+HP,Gaming,15.1,1366x768,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,1.61,59370
+Acer,Notebook,13.3,Full HD 1920x1080,AMD Ryzen 5,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,1.35,47459
+MSI,Notebook,15.2,IPS Panel Full HD 1920x1080,Intel Celeron,4,1TB SSD,AMD Radeon Graphics,macOS,2.75,41309
+Acer,Gaming,14.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.48,76405
+Dell,2 in 1 Convertible,14.0,1366x768,Intel Core i3,8,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.99,40876
+Lenovo,2 in 1 Convertible,12.3,IPS Panel Full HD 1920x1080,Intel Core i7,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.85,114794
+Asus,Workstation,16.7,Full HD 1920x1080,Intel Celeron,4,256GB SSD,AMD Radeon Graphics,Linux,1.88,38441
+Apple,Workstation,14.2,4K Ultra HD 3840x2160,AMD Ryzen 7,16,512GB SSD,Nvidia GeForce GTX 1650,macOS,1.13,86203
+Asus,Netbook,12.7,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.78,129582
+Lenovo,Netbook,13.7,IPS Panel Full HD 1920x1080,Intel Core i3,4,256GB SSD,AMD Radeon Graphics,Windows 11,1.37,38029
+Lenovo,Ultrabook,14.0,1366x768,AMD Ryzen 7,4,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.95,65262
+Lenovo,Notebook,16.3,1366x768,Intel Core i3,8,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.28,47769
+Asus,Workstation,15.8,1366x768,Intel Core i5,64,512GB SSD,AMD Radeon Graphics,No OS,2.98,105698
+MSI,2 in 1 Convertible,16.0,1366x768,Intel Celeron,4,1TB SSD,Intel Iris Xe Graphics,No OS,2.5,40477
+Lenovo,Gaming,11.7,1366x768,AMD Ryzen 5,4,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.3,61542
+Acer,2 in 1 Convertible,14.0,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,macOS,2.94,104605
+Asus,Notebook,14.3,4K Ultra HD 3840x2160,Intel Celeron,16,1TB SSD,Nvidia GeForce RTX 3070,Linux,1.27,61842
+Lenovo,Netbook,11.7,4K Ultra HD 3840x2160,Intel Core i3,64,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.25,100716
+Acer,2 in 1 Convertible,13.1,IPS Panel Full HD 1920x1080,Intel Celeron,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,1.51,95066
+MSI,Ultrabook,15.9,1366x768,Intel Core i3,16,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.91,53331
+Dell,Notebook,12.4,IPS Panel Full HD 1920x1080,Intel Core i5,64,512GB SSD,AMD Radeon Graphics,Windows 11,3.29,108788
+MSI,Netbook,14.7,4K Ultra HD 3840x2160,Intel Core i7,4,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.43,53666
+Lenovo,Gaming,12.8,Full HD 1920x1080,Intel Core i7,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,2.37,141073
+Asus,Netbook,11.7,IPS Panel Full HD 1920x1080,Intel Celeron,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,2.93,58884
+HP,Ultrabook,13.0,1366x768,Intel Core i7,32,1TB HDD,Intel Iris Xe Graphics,Windows 11,1.11,79954
+Lenovo,Notebook,17.2,4K Ultra HD 3840x2160,Intel Core i3,64,1TB SSD,Intel Iris Xe Graphics,Linux,3.3,104713
+HP,Gaming,16.2,4K Ultra HD 3840x2160,AMD Ryzen 7,8,256GB SSD,Nvidia GeForce GTX 1650,Linux,1.57,70976
+Acer,Ultrabook,17.1,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.46,42897
+Dell,Netbook,14.4,4K Ultra HD 3840x2160,AMD Ryzen 7,4,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.87,51635
+Apple,Ultrabook,12.2,1366x768,Intel Core i5,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,2.96,84802
+MSI,Notebook,14.7,Full HD 1920x1080,AMD Ryzen 5,8,1TB HDD,AMD Radeon Graphics,Windows 11,2.67,50684
+Dell,Workstation,14.2,4K Ultra HD 3840x2160,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,2.23,128209
+Lenovo,Ultrabook,16.4,IPS Panel Full HD 1920x1080,Intel Core i7,8,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.47,70310
+HP,Ultrabook,12.2,Full HD 1920x1080,Intel Core i3,32,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,1.21,80549
+MSI,Netbook,14.4,4K Ultra HD 3840x2160,Intel Core i5,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.6,62568
+HP,Netbook,12.5,Full HD 1920x1080,Intel Core i7,8,1TB SSD,AMD Radeon Graphics,No OS,2.6,62331
+Asus,Gaming,13.5,IPS Panel Full HD 1920x1080,Intel Core i5,8,256GB SSD,Nvidia GeForce GTX 1650,macOS,3.24,65752
+HP,Netbook,15.8,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.31,89862
+Asus,2 in 1 Convertible,14.3,IPS Panel Full HD 1920x1080,Intel Core i3,4,1TB HDD,AMD Radeon Graphics,Windows 11,1.29,39869
+Acer,Notebook,13.7,1366x768,Intel Celeron,4,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.83,38364
+MSI,Notebook,13.8,4K Ultra HD 3840x2160,Intel Core i3,64,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.67,112092
+MSI,Workstation,14.2,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce GTX 1650,macOS,1.67,76190
+Apple,Workstation,16.1,4K Ultra HD 3840x2160,Intel Core i3,16,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.77,81680
+Lenovo,Notebook,16.7,4K Ultra HD 3840x2160,Intel Celeron,16,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,3.07,54693
+Asus,Workstation,17.0,1366x768,AMD Ryzen 7,32,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.5,92115
+Apple,Gaming,16.1,4K Ultra HD 3840x2160,Intel Core i5,16,512GB SSD,Intel Iris Xe Graphics,No OS,2.32,94266
+HP,Netbook,13.4,Full HD 1920x1080,Intel Celeron,4,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.86,50843
+HP,Notebook,15.5,4K Ultra HD 3840x2160,Intel Core i7,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.85,63226
+Apple,Workstation,14.1,1366x768,AMD Ryzen 5,16,256GB SSD,Intel Iris Xe Graphics,macOS,1.79,78006
+MSI,Notebook,13.1,4K Ultra HD 3840x2160,AMD Ryzen 7,32,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.87,84312
+HP,2 in 1 Convertible,16.4,Full HD 1920x1080,Intel Core i7,32,256GB SSD,Intel Iris Xe Graphics,Windows 10,1.27,84913
+Acer,Ultrabook,11.8,1366x768,Intel Core i7,16,1TB SSD,AMD Radeon Graphics,macOS,3.17,69950
+Acer,Netbook,16.7,1366x768,AMD Ryzen 5,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.3,64999
+Apple,Notebook,14.2,Full HD 1920x1080,AMD Ryzen 7,32,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,2.15,117519
+Asus,Ultrabook,15.2,Full HD 1920x1080,Intel Core i7,64,1TB HDD,Intel Iris Xe Graphics,No OS,2.57,111640
+Asus,Workstation,15.4,Full HD 1920x1080,Intel Core i7,64,1TB SSD,AMD Radeon Graphics,Windows 11,2.6,118304
+Apple,Ultrabook,16.7,Full HD 1920x1080,AMD Ryzen 7,4,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.42,80938
+Asus,Netbook,15.2,Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,2.91,61893
+MSI,Notebook,15.1,1366x768,Intel Core i7,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,Linux,1.76,64588
+MSI,2 in 1 Convertible,12.0,1366x768,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,3.27,57738
+Asus,Workstation,14.6,4K Ultra HD 3840x2160,AMD Ryzen 7,16,1TB HDD,Intel Iris Xe Graphics,macOS,3.06,65289
+Acer,Notebook,12.5,4K Ultra HD 3840x2160,Intel Core i7,32,1TB HDD,Nvidia GeForce RTX 3060,macOS,1.93,87839
+Asus,Netbook,15.8,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,AMD Radeon Graphics,Windows 11,3.04,108020
+MSI,Workstation,14.5,4K Ultra HD 3840x2160,Intel Celeron,8,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.96,56556
+Dell,Gaming,15.5,4K Ultra HD 3840x2160,Intel Core i5,64,512GB SSD,Intel Iris Xe Graphics,macOS,1.34,121445
+Lenovo,Ultrabook,11.8,Full HD 1920x1080,Intel Celeron,32,1TB SSD,Nvidia GeForce RTX 3060,macOS,3.41,77488
+HP,Netbook,12.1,Full HD 1920x1080,Intel Celeron,16,512GB SSD,Nvidia GeForce RTX 3060,Linux,2.67,61367
+Dell,Gaming,15.7,4K Ultra HD 3840x2160,Intel Core i7,32,1TB HDD,Nvidia GeForce GTX 1650,No OS,2.19,92928
+Asus,Notebook,12.0,IPS Panel Full HD 1920x1080,Intel Core i5,32,1TB SSD,Nvidia GeForce RTX 3060,macOS,2.05,84884
+Acer,2 in 1 Convertible,12.0,Full HD 1920x1080,Intel Core i5,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 10,1.88,118530
+Apple,Workstation,11.7,4K Ultra HD 3840x2160,Intel Core i3,8,256GB SSD,AMD Radeon Graphics,Windows 11,3.46,62014
+Asus,Ultrabook,17.1,4K Ultra HD 3840x2160,Intel Celeron,32,512GB SSD,Nvidia GeForce GTX 1650,macOS,1.42,65025
+Acer,Workstation,15.8,1366x768,Intel Core i5,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.86,112652
+Lenovo,Notebook,13.6,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB HDD,AMD Radeon Graphics,No OS,2.27,44779
+Asus,Workstation,13.3,1366x768,AMD Ryzen 7,16,256GB SSD,Intel Iris Xe Graphics,Windows 10,2.25,67236
+MSI,Ultrabook,13.6,IPS Panel Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,2.23,54768
+Apple,Notebook,16.0,Full HD 1920x1080,AMD Ryzen 5,4,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.52,66715
+Acer,Workstation,15.4,IPS Panel Full HD 1920x1080,Intel Core i7,64,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.45,112207
+Acer,2 in 1 Convertible,12.7,4K Ultra HD 3840x2160,AMD Ryzen 7,8,1TB HDD,Intel Iris Xe Graphics,Linux,1.71,59205
+Acer,Netbook,12.6,4K Ultra HD 3840x2160,AMD Ryzen 7,32,256GB SSD,Intel Iris Xe Graphics,macOS,3.29,81874
+Lenovo,Notebook,12.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.37,61074
+Asus,Netbook,15.4,IPS Panel Full HD 1920x1080,Intel Core i3,8,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.92,45029
+Lenovo,Notebook,16.0,IPS Panel Full HD 1920x1080,Intel Core i7,64,512GB SSD,AMD Radeon Graphics,No OS,2.92,113852
+HP,2 in 1 Convertible,13.1,1366x768,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,3.04,53954
+HP,Netbook,11.7,IPS Panel Full HD 1920x1080,Intel Core i5,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,3.23,61180
+Asus,Gaming,12.1,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.73,70035
+MSI,Ultrabook,17.1,1366x768,AMD Ryzen 7,8,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,1.64,72959
+Lenovo,Gaming,13.3,1366x768,Intel Core i7,8,512GB SSD,Nvidia GeForce RTX 3060,No OS,2.22,85649
+Apple,Workstation,16.0,IPS Panel Full HD 1920x1080,Intel Core i3,64,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.74,127581
+Acer,2 in 1 Convertible,15.2,Full HD 1920x1080,Intel Core i7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.86,126833
+Acer,Gaming,13.8,1366x768,Intel Core i7,64,256GB SSD,AMD Radeon Graphics,Windows 11,2.63,132895
+Asus,Notebook,12.8,4K Ultra HD 3840x2160,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,3.2,87507
+MSI,Workstation,12.3,1366x768,Intel Core i5,8,1TB HDD,Nvidia GeForce GTX 1650,No OS,1.3,50622
+HP,Workstation,15.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Linux,3.3,83581
+HP,Gaming,16.0,Full HD 1920x1080,AMD Ryzen 5,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.8,131301
+Acer,Gaming,15.3,IPS Panel Full HD 1920x1080,Intel Core i7,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,2.28,141440
+Asus,2 in 1 Convertible,14.6,4K Ultra HD 3840x2160,AMD Ryzen 5,8,1TB SSD,Intel Iris Xe Graphics,No OS,2.15,54003
+Lenovo,Ultrabook,11.8,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,macOS,2.92,113402
+HP,Gaming,17.1,4K Ultra HD 3840x2160,Intel Core i7,32,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.11,106088
+Lenovo,Gaming,16.2,IPS Panel Full HD 1920x1080,Intel Core i7,32,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,3.36,95057
+MSI,Netbook,13.3,1366x768,Intel Celeron,64,256GB SSD,Intel Iris Xe Graphics,macOS,3.27,100715
+HP,Notebook,17.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3070,Linux,3.19,60534
+HP,Netbook,15.0,Full HD 1920x1080,Intel Core i3,8,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.27,46778
+Dell,Netbook,14.9,1366x768,Intel Core i5,8,512GB SSD,Nvidia GeForce GTX 1650,No OS,3.15,52379
+HP,Workstation,15.9,4K Ultra HD 3840x2160,Intel Core i3,4,512GB SSD,AMD Radeon Graphics,Windows 10,2.98,36892
+Apple,Ultrabook,16.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.35,127052
+Asus,Notebook,15.3,4K Ultra HD 3840x2160,Intel Core i5,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 11,1.36,55193
+Asus,2 in 1 Convertible,12.3,4K Ultra HD 3840x2160,Intel Core i3,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.34,66922
+Lenovo,2 in 1 Convertible,13.5,Full HD 1920x1080,Intel Celeron,16,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.13,59557
+MSI,Gaming,16.9,1366x768,Intel Core i5,16,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.42,85095
+HP,Gaming,12.9,Full HD 1920x1080,Intel Core i7,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,3.44,76245
+Apple,2 in 1 Convertible,13.7,Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,2.15,82621
+Lenovo,Gaming,14.1,Full HD 1920x1080,Intel Core i5,16,1TB HDD,AMD Radeon Graphics,Linux,2.4,69313
+Dell,Ultrabook,14.1,4K Ultra HD 3840x2160,Intel Celeron,4,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,3.42,50298
+Lenovo,Netbook,15.1,Full HD 1920x1080,Intel Core i5,32,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.71,73993
+Lenovo,Gaming,17.0,Full HD 1920x1080,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,3.16,95324
+HP,Workstation,13.0,1366x768,Intel Celeron,4,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.41,50721
+Dell,Gaming,12.3,1366x768,Intel Core i3,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.47,56099
+Lenovo,Notebook,12.7,Full HD 1920x1080,AMD Ryzen 7,16,512GB SSD,Nvidia GeForce RTX 3060,macOS,1.92,75177
+Apple,Ultrabook,16.7,1366x768,Intel Core i3,64,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.45,130982
+Apple,Notebook,15.3,1366x768,AMD Ryzen 5,16,512GB SSD,Intel Iris Xe Graphics,macOS,1.28,79534
+Asus,Notebook,13.2,Full HD 1920x1080,Intel Celeron,4,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.94,49506
+Dell,Workstation,16.3,4K Ultra HD 3840x2160,Intel Core i3,32,1TB SSD,Intel Iris Xe Graphics,No OS,1.78,68593
+Dell,Ultrabook,16.5,Full HD 1920x1080,Intel Core i5,16,1TB HDD,Nvidia GeForce GTX 1650,macOS,3.23,56753
+Asus,Ultrabook,16.4,1366x768,Intel Celeron,64,512GB SSD,AMD Radeon Graphics,Linux,1.98,99008
+Lenovo,Ultrabook,16.8,4K Ultra HD 3840x2160,Intel Core i7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,1.44,78817
+Dell,Ultrabook,13.0,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB SSD,AMD Radeon Graphics,Linux,2.77,47468
+Apple,Ultrabook,15.9,4K Ultra HD 3840x2160,Intel Celeron,16,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.49,82530
+Apple,Workstation,14.2,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.91,67162
+HP,Gaming,16.4,4K Ultra HD 3840x2160,Intel Celeron,32,256GB SSD,Nvidia GeForce RTX 3070,Linux,3.42,90999
+Dell,Notebook,15.8,Full HD 1920x1080,Intel Core i5,32,256GB SSD,Nvidia GeForce RTX 3060,No OS,2.97,83625
+Lenovo,Ultrabook,16.0,IPS Panel Full HD 1920x1080,Intel Core i7,4,256GB SSD,AMD Radeon Graphics,Windows 10,1.15,56777
+Asus,Gaming,15.3,IPS Panel Full HD 1920x1080,Intel Core i7,8,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,2.54,85506
+Asus,Gaming,12.6,IPS Panel Full HD 1920x1080,AMD Ryzen 5,4,1TB HDD,Nvidia GeForce GTX 1650,Linux,2.77,59072
+Lenovo,Notebook,14.7,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 10,3.08,63665
+MSI,Workstation,17.2,1366x768,Intel Core i3,4,512GB SSD,Nvidia GeForce GTX 1650,No OS,1.23,40684
+Acer,2 in 1 Convertible,16.9,IPS Panel Full HD 1920x1080,Intel Core i7,4,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.25,65585
+HP,2 in 1 Convertible,11.8,4K Ultra HD 3840x2160,Intel Core i7,8,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.38,72729
+Asus,Gaming,12.5,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.51,83958
+Dell,Netbook,12.4,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD,Nvidia GeForce GTX 1650,No OS,1.87,110512
+HP,Netbook,15.7,4K Ultra HD 3840x2160,Intel Core i7,64,1TB HDD,Nvidia GeForce GTX 1650,No OS,2.16,109399
+Dell,Notebook,16.3,1366x768,Intel Celeron,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,3.1,66324
+MSI,2 in 1 Convertible,12.8,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD,AMD Radeon Graphics,macOS,3.33,49445
+Apple,Gaming,14.5,IPS Panel Full HD 1920x1080,Intel Core i7,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.61,113214
+HP,Workstation,16.4,1366x768,Intel Core i5,8,1TB HDD,Nvidia GeForce RTX 3060,No OS,2.05,57931
+Asus,2 in 1 Convertible,15.8,Full HD 1920x1080,Intel Core i3,64,512GB SSD,Intel Iris Xe Graphics,Windows 10,1.71,99422
+HP,Gaming,14.7,Full HD 1920x1080,AMD Ryzen 5,4,512GB SSD,Nvidia GeForce GTX 1650,Linux,3.46,58662
+HP,Gaming,15.0,1366x768,Intel Core i5,8,512GB SSD,AMD Radeon Graphics,Windows 10,3.46,66597
+HP,Ultrabook,14.5,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,3.32,47912
+Acer,Workstation,13.3,Full HD 1920x1080,Intel Core i5,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.99,61134
+HP,Ultrabook,14.8,Full HD 1920x1080,Intel Core i3,8,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.88,51382
+Dell,Notebook,15.5,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,3.06,40115
+Apple,Ultrabook,16.6,4K Ultra HD 3840x2160,AMD Ryzen 7,4,256GB SSD,Nvidia GeForce RTX 3070,macOS,2.08,84545
+MSI,Ultrabook,15.2,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.88,55587
+Lenovo,2 in 1 Convertible,15.9,1366x768,Intel Core i5,32,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.89,88752
+HP,Netbook,12.5,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.29,71415
+Asus,Gaming,14.2,1366x768,Intel Core i5,8,512GB SSD,AMD Radeon Graphics,Windows 10,1.22,66443
+HP,Workstation,11.7,Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.18,76764
+Asus,Ultrabook,13.0,4K Ultra HD 3840x2160,Intel Core i3,16,512GB SSD,Intel Iris Xe Graphics,Windows 10,2.17,51896
+Dell,Workstation,15.7,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,3.25,61211
+Asus,Netbook,17.3,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.4,125309
+Lenovo,Netbook,12.2,1366x768,Intel Core i5,64,512GB SSD,Intel Iris Xe Graphics,Linux,1.4,105403
+Apple,Ultrabook,13.9,1366x768,Intel Core i5,64,512GB SSD,Nvidia GeForce GTX 1650,No OS,1.45,129182
+Asus,Notebook,16.2,IPS Panel Full HD 1920x1080,Intel Celeron,4,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.17,38564
+Asus,Ultrabook,12.8,1366x768,Intel Core i3,8,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,1.27,60361
+Apple,2 in 1 Convertible,14.8,IPS Panel Full HD 1920x1080,Intel Core i5,32,512GB SSD,Intel Iris Xe Graphics,Linux,2.68,96027
+Lenovo,Gaming,15.8,IPS Panel Full HD 1920x1080,Intel Core i7,4,512GB SSD,Nvidia GeForce RTX 3070,No OS,2.14,80818
+HP,Notebook,15.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,AMD Radeon Graphics,Linux,2.93,47878
+Asus,Ultrabook,12.7,Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD,Nvidia GeForce GTX 1650,macOS,3.48,59883
+Apple,Workstation,13.6,1366x768,Intel Celeron,16,1TB HDD,Nvidia GeForce RTX 3070,No OS,2.68,81352
+Dell,Notebook,16.1,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD,Nvidia GeForce GTX 1650,Linux,1.22,62009
+Apple,Notebook,14.8,4K Ultra HD 3840x2160,Intel Core i3,4,1TB HDD,Intel Iris Xe Graphics,macOS,1.35,57240
+Dell,Ultrabook,11.6,1366x768,Intel Celeron,16,512GB SSD,Nvidia GeForce RTX 3060,Linux,3.21,60316
+Lenovo,Notebook,15.9,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.37,68820
+HP,Workstation,11.8,4K Ultra HD 3840x2160,AMD Ryzen 7,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,No OS,3.08,77003
+Apple,Netbook,15.9,4K Ultra HD 3840x2160,Intel Core i7,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,3.16,136948
+MSI,Notebook,12.8,1366x768,Intel Core i3,16,512GB SSD,Intel Iris Xe Graphics,Windows 10,3.33,47497
+MSI,Netbook,17.1,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD,AMD Radeon Graphics,Windows 11,3.38,41463
+Acer,Workstation,13.7,IPS Panel Full HD 1920x1080,Intel Celeron,4,1TB SSD,Intel Iris Xe Graphics,No OS,2.43,42179
+Asus,Ultrabook,13.5,1366x768,Intel Core i5,32,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.92,83134
+Lenovo,Gaming,12.4,IPS Panel Full HD 1920x1080,Intel Core i7,16,512GB SSD,AMD Radeon Graphics,Linux,3.41,79061
+Apple,Notebook,13.3,4K Ultra HD 3840x2160,Intel Core i7,8,1TB SSD,Intel Iris Xe Graphics,macOS,2.41,78532
+MSI,Gaming,16.6,4K Ultra HD 3840x2160,Intel Celeron,32,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,1.25,92830
+Asus,Workstation,17.3,IPS Panel Full HD 1920x1080,Intel Celeron,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.64,64558
+MSI,Notebook,13.7,Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.51,114259
+Apple,Netbook,14.2,4K Ultra HD 3840x2160,AMD Ryzen 5,32,256GB SSD,Intel Iris Xe Graphics,Windows 10,3.25,97120
+Dell,2 in 1 Convertible,15.7,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.67,61428
+Apple,Gaming,16.7,4K Ultra HD 3840x2160,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3070,No OS,1.94,104107
+Acer,Notebook,15.0,Full HD 1920x1080,Intel Core i5,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,3.42,64031
+Apple,Gaming,13.8,Full HD 1920x1080,AMD Ryzen 7,16,256GB SSD,Intel Iris Xe Graphics,Linux,3.02,102351
+Apple,Notebook,14.0,Full HD 1920x1080,AMD Ryzen 5,16,1TB HDD,AMD Radeon Graphics,Windows 10,2.61,76383
+Acer,Ultrabook,15.6,IPS Panel Full HD 1920x1080,Intel Core i5,32,1TB SSD,Intel Iris Xe Graphics,Linux,1.8,76308
+Lenovo,Netbook,11.6,Full HD 1920x1080,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.0,69749
+Apple,Gaming,15.1,Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.71,147008
+Acer,2 in 1 Convertible,13.6,Full HD 1920x1080,AMD Ryzen 7,16,1TB HDD,Nvidia GeForce RTX 3060,No OS,1.27,73459
+Asus,2 in 1 Convertible,16.1,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,1.72,39790
+Dell,Workstation,12.1,Full HD 1920x1080,Intel Core i3,64,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.81,98553
+Dell,Notebook,15.0,4K Ultra HD 3840x2160,AMD Ryzen 7,4,256GB SSD,AMD Radeon Graphics,Linux,2.25,53757
+Apple,Gaming,14.3,Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3060,Linux,2.07,117948
+Lenovo,Workstation,15.3,Full HD 1920x1080,Intel Core i7,64,512GB SSD,Nvidia GeForce RTX 3060,macOS,1.46,123126
+Lenovo,Gaming,12.0,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD,Intel Iris Xe Graphics,Windows 10,2.16,131912
+Asus,Notebook,14.9,4K Ultra HD 3840x2160,AMD Ryzen 7,8,512GB SSD,AMD Radeon Graphics,Linux,2.95,57892
+Apple,2 in 1 Convertible,14.8,Full HD 1920x1080,AMD Ryzen 7,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.73,100499
+Dell,Ultrabook,14.8,4K Ultra HD 3840x2160,Intel Core i3,32,256GB SSD,Intel Iris Xe Graphics,Linux,1.11,67617
+Lenovo,2 in 1 Convertible,15.0,4K Ultra HD 3840x2160,Intel Core i5,64,256GB SSD,Nvidia GeForce GTX 1650,No OS,2.7,110841
+Apple,Workstation,15.5,1366x768,Intel Core i7,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,3.43,104758
+MSI,Netbook,16.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,AMD Radeon Graphics,macOS,2.56,105288
+Lenovo,Ultrabook,13.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.39,62300
+Acer,Workstation,16.3,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,No OS,1.87,105692
+MSI,Notebook,14.4,1366x768,AMD Ryzen 7,32,512GB SSD,Nvidia GeForce RTX 3070,No OS,3.18,92180
+Lenovo,Ultrabook,12.0,1366x768,Intel Core i7,32,1TB SSD,Nvidia GeForce RTX 3060,No OS,1.66,94561
+Dell,Workstation,11.9,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.56,105385
+HP,Notebook,13.5,1366x768,Intel Celeron,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.07,105029
+MSI,2 in 1 Convertible,16.1,1366x768,AMD Ryzen 5,64,256GB SSD,AMD Radeon Graphics,macOS,1.6,103323
+Asus,Netbook,15.6,1366x768,AMD Ryzen 7,16,1TB HDD,Nvidia GeForce RTX 3070,No OS,3.05,73382
+Asus,Notebook,16.1,IPS Panel Full HD 1920x1080,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,2.88,69335
+Dell,Gaming,14.5,IPS Panel Full HD 1920x1080,Intel Core i5,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.69,94706
+Lenovo,Notebook,14.1,IPS Panel Full HD 1920x1080,Intel Core i7,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.67,71471
+Apple,Notebook,12.4,1366x768,Intel Core i5,64,256GB SSD,AMD Radeon Graphics,Windows 10,1.33,126546
+Lenovo,Netbook,13.5,IPS Panel Full HD 1920x1080,Intel Core i5,8,1TB SSD,Nvidia GeForce RTX 3070,macOS,2.48,64385
+Dell,Gaming,14.1,1366x768,Intel Core i7,64,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.43,139555
+Asus,Workstation,12.1,Full HD 1920x1080,Intel Core i7,64,1TB SSD,Nvidia GeForce RTX 3060,macOS,1.55,129106
+Lenovo,Workstation,12.9,1366x768,AMD Ryzen 5,16,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,1.23,64065
+Asus,Notebook,15.0,4K Ultra HD 3840x2160,AMD Ryzen 5,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,1.29,76923
+MSI,Gaming,15.8,IPS Panel Full HD 1920x1080,Intel Core i7,64,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,3.48,137875
+Apple,Gaming,17.3,IPS Panel Full HD 1920x1080,Intel Celeron,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.98,105766
+MSI,Netbook,16.9,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,3.31,51768
+Asus,2 in 1 Convertible,15.3,1366x768,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.57,85747
+Asus,Workstation,14.0,Full HD 1920x1080,Intel Core i3,8,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,3.41,51040
+HP,Netbook,15.2,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,1.44,43315
+HP,Ultrabook,16.1,4K Ultra HD 3840x2160,Intel Core i7,64,1TB HDD,AMD Radeon Graphics,Windows 11,2.32,109287
+MSI,Workstation,12.3,1366x768,Intel Celeron,32,512GB SSD,Nvidia GeForce GTX 1650,Linux,3.09,65164
+Acer,Netbook,13.9,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3070,macOS,1.94,121635
+MSI,Workstation,16.4,1366x768,Intel Core i5,16,256GB SSD,Intel Iris Xe Graphics,Linux,2.12,56578
+HP,2 in 1 Convertible,13.8,4K Ultra HD 3840x2160,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,1.41,68940
+Asus,Ultrabook,14.9,4K Ultra HD 3840x2160,AMD Ryzen 7,64,1TB SSD,Nvidia GeForce RTX 3070,No OS,1.4,126837
+Dell,2 in 1 Convertible,15.0,IPS Panel Full HD 1920x1080,Intel Core i3,16,1TB HDD,Intel Iris Xe Graphics,Windows 10,2.59,51061
+MSI,Ultrabook,12.7,IPS Panel Full HD 1920x1080,Intel Celeron,64,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,2.72,103297
+Asus,Notebook,13.7,IPS Panel Full HD 1920x1080,Intel Core i7,32,1TB HDD,Nvidia GeForce RTX 3070,No OS,2.97,89093
+Dell,Netbook,13.5,1366x768,Intel Celeron,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.44,66553
+Dell,Ultrabook,11.7,IPS Panel Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,2.65,91028
+HP,2 in 1 Convertible,11.7,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.13,72739
+MSI,Workstation,16.3,4K Ultra HD 3840x2160,AMD Ryzen 5,4,1TB SSD,Intel Iris Xe Graphics,macOS,1.49,47459
+Lenovo,Ultrabook,13.2,Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce GTX 1650,No OS,3.46,58562
+Apple,Netbook,14.6,1366x768,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,No OS,1.28,69724
+HP,Ultrabook,13.3,Full HD 1920x1080,AMD Ryzen 7,32,512GB SSD,Intel Iris Xe Graphics,Windows 10,2.73,80246
+HP,Gaming,17.0,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Linux,1.52,77375
+Lenovo,Workstation,13.1,Full HD 1920x1080,Intel Core i7,32,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.82,79447
+Apple,Netbook,14.0,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Linux,2.79,78073
+Asus,Netbook,16.6,Full HD 1920x1080,Intel Core i5,32,1TB HDD,Nvidia GeForce RTX 3070,Linux,1.66,81603
+Acer,Notebook,16.4,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3070,Linux,1.75,60037
+MSI,2 in 1 Convertible,12.7,Full HD 1920x1080,Intel Celeron,8,1TB HDD,Intel Iris Xe Graphics,Windows 10,2.67,39246
+Acer,Notebook,16.2,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.04,123281
+Asus,Netbook,14.2,IPS Panel Full HD 1920x1080,Intel Core i5,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,1.57,78604
+HP,Workstation,14.4,1366x768,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.86,52339
+Apple,Ultrabook,12.4,IPS Panel Full HD 1920x1080,Intel Celeron,64,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.47,123242
+HP,Ultrabook,12.1,IPS Panel Full HD 1920x1080,Intel Celeron,8,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,3.15,49183
+Dell,Workstation,15.7,Full HD 1920x1080,Intel Core i7,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.34,95760
+HP,Netbook,14.4,4K Ultra HD 3840x2160,Intel Celeron,64,256GB SSD,Nvidia GeForce RTX 3060,Linux,1.35,109883
+HP,Ultrabook,14.1,1366x768,Intel Core i7,32,512GB SSD,Nvidia GeForce GTX 1650,macOS,2.77,80675
+Asus,Ultrabook,15.8,IPS Panel Full HD 1920x1080,Intel Celeron,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.35,49335
+Asus,Ultrabook,16.0,1366x768,Intel Core i3,64,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.82,109175
+Asus,2 in 1 Convertible,12.5,Full HD 1920x1080,Intel Core i5,8,1TB SSD,AMD Radeon Graphics,Windows 11,2.11,53633
+Acer,2 in 1 Convertible,15.1,IPS Panel Full HD 1920x1080,Intel Core i3,4,512GB SSD,AMD Radeon Graphics,Windows 10,1.82,37808
+Dell,Gaming,12.4,Full HD 1920x1080,Intel Celeron,8,256GB SSD,Nvidia GeForce RTX 3070,No OS,1.73,71302
+Asus,Notebook,15.9,1366x768,Intel Core i5,32,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.49,82961
+Apple,Workstation,15.3,Full HD 1920x1080,Intel Core i5,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,1.97,92170
+Acer,Workstation,17.1,1366x768,AMD Ryzen 7,8,1TB SSD,Nvidia GeForce RTX 3070,Windows 11,1.7,71144
+Lenovo,Workstation,12.0,Full HD 1920x1080,Intel Core i3,16,256GB SSD,AMD Radeon Graphics,Linux,2.74,55606
+Apple,Gaming,11.9,1366x768,AMD Ryzen 7,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,2.74,101566
+MSI,2 in 1 Convertible,13.2,4K Ultra HD 3840x2160,Intel Core i5,64,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.3,119952
+MSI,Netbook,13.1,Full HD 1920x1080,Intel Core i7,64,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,2.97,122337
+Apple,Netbook,13.0,Full HD 1920x1080,Intel Core i5,16,512GB SSD,Nvidia GeForce RTX 3060,Linux,3.12,88221
+Asus,Gaming,16.8,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD,Nvidia GeForce RTX 3060,No OS,2.49,136937
+Lenovo,Netbook,13.0,4K Ultra HD 3840x2160,Intel Core i3,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Linux,2.59,44378
+Lenovo,Workstation,13.2,Full HD 1920x1080,Intel Celeron,16,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.78,57380
+Acer,Notebook,15.9,4K Ultra HD 3840x2160,Intel Celeron,32,1TB SSD,Nvidia GeForce GTX 1650,Linux,3.25,71763
+Lenovo,Ultrabook,14.2,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB SSD,Nvidia GeForce RTX 3070,No OS,1.16,56313
+MSI,2 in 1 Convertible,16.0,1366x768,Intel Celeron,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,1.94,46478
+Dell,2 in 1 Convertible,12.0,1366x768,Intel Celeron,8,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.83,52895
+Asus,Gaming,14.4,1366x768,AMD Ryzen 7,32,256GB SSD,Intel Iris Xe Graphics,macOS,1.29,97143
+Lenovo,2 in 1 Convertible,11.8,IPS Panel Full HD 1920x1080,Intel Core i3,4,256GB SSD,AMD Radeon Graphics,No OS,1.54,42238
+Acer,Workstation,12.0,4K Ultra HD 3840x2160,AMD Ryzen 5,64,256GB SSD,AMD Radeon Graphics,macOS,2.51,105462
+MSI,Netbook,16.8,4K Ultra HD 3840x2160,Intel Core i7,16,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.44,79556
+Dell,Workstation,12.4,Full HD 1920x1080,Intel Core i7,4,512GB SSD,Nvidia GeForce RTX 3070,macOS,2.87,64545
+HP,Gaming,14.6,4K Ultra HD 3840x2160,Intel Celeron,16,512GB SSD,Nvidia GeForce GTX 1650,No OS,3.05,68283
+HP,Workstation,13.9,Full HD 1920x1080,Intel Core i7,64,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,1.41,117877
+Dell,Netbook,13.6,IPS Panel Full HD 1920x1080,Intel Core i3,32,256GB SSD,AMD Radeon Graphics,Windows 11,1.14,67977
+MSI,Notebook,16.7,1366x768,Intel Core i3,8,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.76,50483
+Acer,Gaming,11.7,1366x768,Intel Core i5,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,1.82,67382
+Dell,Notebook,15.4,1366x768,Intel Core i5,32,1TB HDD,Nvidia GeForce GTX 1650,macOS,2.6,70666
+Asus,Ultrabook,17.1,4K Ultra HD 3840x2160,Intel Core i7,4,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.46,49048
+Asus,Notebook,14.8,Full HD 1920x1080,AMD Ryzen 5,4,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.23,57794
+HP,Ultrabook,16.9,Full HD 1920x1080,Intel Core i5,16,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.31,68476
+Lenovo,Ultrabook,11.9,IPS Panel Full HD 1920x1080,Intel Core i5,32,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.5,83798
+Acer,Notebook,14.0,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,2.33,42070
+HP,Gaming,13.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,32,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,2.29,98480
+Lenovo,Netbook,15.8,Full HD 1920x1080,Intel Celeron,64,256GB SSD,Nvidia GeForce GTX 1650,No OS,1.9,101676
+Lenovo,Workstation,17.2,Full HD 1920x1080,Intel Core i7,8,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.27,58014
+Asus,Workstation,13.1,1366x768,Intel Core i5,8,512GB SSD,AMD Radeon Graphics,macOS,1.31,52337
+MSI,Netbook,15.3,4K Ultra HD 3840x2160,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.14,63395
+Apple,Ultrabook,12.7,Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Nvidia GeForce RTX 3070,Windows 11,1.95,106649
+MSI,Ultrabook,14.8,1366x768,Intel Core i7,32,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.34,82520
+Apple,Gaming,14.2,4K Ultra HD 3840x2160,AMD Ryzen 5,16,1TB HDD,Nvidia GeForce RTX 3070,Linux,1.83,98324
+Dell,2 in 1 Convertible,17.1,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce GTX 1650,Linux,2.75,55213
+Asus,Notebook,15.1,4K Ultra HD 3840x2160,AMD Ryzen 5,16,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,3.17,75672
+Lenovo,Ultrabook,13.6,4K Ultra HD 3840x2160,Intel Core i5,8,1TB HDD,Nvidia GeForce GTX 1650,macOS,1.82,45108
+Acer,Workstation,12.3,Full HD 1920x1080,Intel Core i7,16,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.56,65927
+Apple,Gaming,12.5,Full HD 1920x1080,AMD Ryzen 5,16,1TB SSD,Nvidia GeForce GTX 1650,macOS,1.38,97299
+MSI,Notebook,12.9,4K Ultra HD 3840x2160,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.58,108445
+Lenovo,Gaming,13.0,Full HD 1920x1080,Intel Core i5,16,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,2.17,77478
+Apple,Notebook,16.4,Full HD 1920x1080,Intel Core i7,32,512GB SSD,AMD Radeon Graphics,No OS,1.55,99877
+Apple,Notebook,14.8,Full HD 1920x1080,Intel Core i3,16,1TB HDD,Nvidia GeForce RTX 3070,Linux,2.67,76984
+Apple,Netbook,14.6,1366x768,Intel Core i5,8,512GB SSD,AMD Radeon Graphics,macOS,1.46,70997
+Acer,Ultrabook,12.3,1366x768,Intel Core i7,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,2.43,67072
+Asus,Gaming,16.5,4K Ultra HD 3840x2160,AMD Ryzen 5,4,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.37,66571
+Acer,Gaming,15.7,Full HD 1920x1080,Intel Core i7,8,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,2.86,80545
+HP,Netbook,12.0,1366x768,Intel Core i7,4,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.23,65715
+Lenovo,Workstation,15.6,4K Ultra HD 3840x2160,Intel Celeron,8,256GB SSD,Intel Iris Xe Graphics,Windows 11,3.23,42959
+Asus,Workstation,14.7,Full HD 1920x1080,Intel Core i7,32,1TB SSD,Nvidia GeForce RTX 3060,macOS,2.79,96248
+Asus,Ultrabook,12.1,IPS Panel Full HD 1920x1080,Intel Core i3,32,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.62,77962
+Asus,Ultrabook,14.2,Full HD 1920x1080,Intel Core i7,32,256GB SSD,AMD Radeon Graphics,Windows 10,1.54,79946
+MSI,2 in 1 Convertible,14.4,Full HD 1920x1080,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Windows 11,2.14,52136
+Asus,Netbook,12.5,1366x768,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3060,Linux,3.06,116949
+Acer,Workstation,17.0,4K Ultra HD 3840x2160,Intel Core i3,8,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.12,44976
+Asus,Notebook,16.4,4K Ultra HD 3840x2160,AMD Ryzen 5,32,256GB SSD,Intel Iris Xe Graphics,Windows 10,2.35,75100
+Dell,Gaming,15.4,1366x768,AMD Ryzen 5,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,Linux,3.17,68997
+Lenovo,Ultrabook,14.2,Full HD 1920x1080,Intel Core i3,4,256GB SSD,Nvidia GeForce RTX 3070,No OS,1.11,46418
+Asus,Gaming,13.9,IPS Panel Full HD 1920x1080,Intel Core i5,64,256GB SSD,Nvidia GeForce GTX 1650,macOS,1.18,119822
+Lenovo,Gaming,15.3,Full HD 1920x1080,AMD Ryzen 7,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,3.29,82581
+Dell,2 in 1 Convertible,14.7,Full HD 1920x1080,Intel Core i7,8,256GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.96,69654
+Dell,Workstation,12.0,IPS Panel Full HD 1920x1080,Intel Celeron,64,512GB SSD,Nvidia GeForce GTX 1650,No OS,2.18,98586
+Lenovo,Ultrabook,14.5,1366x768,AMD Ryzen 7,64,256GB SSD,Intel Iris Xe Graphics,macOS,2.91,113485
+Apple,Gaming,16.2,4K Ultra HD 3840x2160,Intel Core i7,4,1TB HDD,AMD Radeon Graphics,macOS,3.39,88862
+HP,Ultrabook,14.2,1366x768,Intel Core i7,32,256GB SSD,AMD Radeon Graphics,Windows 11,2.95,80455
+MSI,Notebook,11.9,1366x768,AMD Ryzen 5,8,1TB HDD,Intel Iris Xe Graphics,Linux,3.12,52454
+Apple,2 in 1 Convertible,16.1,Full HD 1920x1080,Intel Core i7,16,256GB SSD,Nvidia GeForce RTX 3060,macOS,2.93,93309
+Apple,Notebook,12.7,4K Ultra HD 3840x2160,Intel Celeron,16,256GB SSD,Intel Iris Xe Graphics,Windows 10,1.5,73096
+Acer,Ultrabook,13.1,4K Ultra HD 3840x2160,Intel Core i7,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,3.1,68078
+MSI,Ultrabook,12.5,1366x768,Intel Core i3,8,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.57,47820
+MSI,Workstation,13.5,IPS Panel Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,Intel Iris Xe Graphics,No OS,3.24,55757
+Apple,Gaming,15.9,1366x768,Intel Core i3,4,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,2.2,82331
+Asus,Gaming,14.6,IPS Panel Full HD 1920x1080,Intel Celeron,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.72,63498
+Acer,Notebook,12.8,4K Ultra HD 3840x2160,Intel Core i7,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Windows 10,2.29,82057
+Acer,2 in 1 Convertible,16.6,1366x768,Intel Celeron,4,512GB SSD,AMD Radeon Graphics,Linux,1.33,40231
+Dell,Netbook,16.6,Full HD 1920x1080,AMD Ryzen 5,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,1.8,80364
+MSI,Gaming,16.6,1366x768,Intel Core i3,8,512GB SSD,Nvidia GeForce RTX 3070,No OS,3.46,68759
+Apple,Workstation,13.0,4K Ultra HD 3840x2160,Intel Core i3,4,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Linux,3.41,62464
+Dell,Notebook,14.2,Full HD 1920x1080,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,1.87,61801
+Lenovo,Notebook,17.2,Full HD 1920x1080,Intel Core i7,4,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,3.49,55674
+HP,Netbook,16.0,IPS Panel Full HD 1920x1080,AMD Ryzen 5,8,512GB SSD,Intel Iris Xe Graphics,Windows 10,3.13,52174
+Acer,Workstation,11.8,Full HD 1920x1080,Intel Core i3,32,1TB HDD,Nvidia GeForce GTX 1650,No OS,2.57,62566
+Lenovo,2 in 1 Convertible,12.0,Full HD 1920x1080,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.2,73649
+Lenovo,Workstation,14.2,1366x768,AMD Ryzen 5,8,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 11,3.26,64102
+Asus,2 in 1 Convertible,16.8,4K Ultra HD 3840x2160,Intel Celeron,4,512GB SSD,Nvidia GeForce GTX 1650,macOS,2.44,40036
+HP,Workstation,14.7,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD,Nvidia GeForce GTX 1650,Windows 10,3.18,52421
+Lenovo,Workstation,14.4,1366x768,Intel Core i7,32,256GB SSD,Intel Iris Xe Graphics,Linux,3.1,84311
+Lenovo,Ultrabook,12.2,Full HD 1920x1080,Intel Core i5,32,256GB SSD,Intel Iris Xe Graphics,macOS,3.1,77104
+HP,Notebook,15.3,Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Linux,2.78,54263
+HP,Workstation,16.3,IPS Panel Full HD 1920x1080,Intel Core i5,8,1TB HDD,Nvidia GeForce RTX 3060,Linux,1.8,59134
+Lenovo,Netbook,13.8,4K Ultra HD 3840x2160,Intel Celeron,4,512GB SSD,Nvidia GeForce GTX 1650,Linux,1.91,39817
+HP,Workstation,16.0,IPS Panel Full HD 1920x1080,Intel Celeron,8,1TB SSD,Nvidia GeForce RTX 3060,Windows 10,1.84,58200
+Lenovo,Gaming,17.1,1366x768,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3070,No OS,1.15,134774
+Lenovo,Notebook,12.8,IPS Panel Full HD 1920x1080,Intel Core i7,32,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.5,86288
+Asus,Gaming,14.6,Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.78,135227
+Apple,Notebook,13.2,1366x768,AMD Ryzen 7,32,256GB SSD,AMD Radeon Graphics,No OS,3.15,105702
+Lenovo,Gaming,16.1,Full HD 1920x1080,AMD Ryzen 7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 10,1.44,100734
+Dell,Workstation,14.9,4K Ultra HD 3840x2160,Intel Core i7,64,1TB SSD,Nvidia GeForce GTX 1650,Linux,2.41,116167
+Acer,Workstation,15.2,Full HD 1920x1080,Intel Core i7,64,1TB HDD,Nvidia GeForce RTX 3070,Windows 11,1.12,122857
+MSI,Ultrabook,16.1,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD + 1TB HDD,AMD Radeon Graphics,macOS,1.33,54018
+Apple,Netbook,13.9,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB SSD,AMD Radeon Graphics,No OS,1.23,129679
+Apple,Gaming,16.8,Full HD 1920x1080,Intel Core i5,8,512GB SSD,Nvidia GeForce RTX 3070,No OS,2.84,92381
+Apple,2 in 1 Convertible,14.6,1366x768,AMD Ryzen 5,8,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,1.29,76951
+Asus,Ultrabook,12.5,1366x768,AMD Ryzen 5,8,512GB SSD,AMD Radeon Graphics,Windows 10,2.82,50719
+Lenovo,Gaming,15.6,4K Ultra HD 3840x2160,Intel Celeron,32,256GB SSD,Intel Iris Xe Graphics,macOS,1.7,78623
+Asus,Gaming,16.1,1366x768,AMD Ryzen 7,32,512GB SSD,AMD Radeon Graphics,Windows 11,3.21,95825
+Lenovo,Ultrabook,13.4,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce RTX 3060,Linux,3.05,116000
+Asus,Workstation,16.5,4K Ultra HD 3840x2160,Intel Core i3,32,1TB HDD,Nvidia GeForce RTX 3060,macOS,3.4,73441
+Asus,Gaming,16.8,1366x768,Intel Core i5,64,256GB SSD,Nvidia GeForce GTX 1650,No OS,3.22,123544
+Acer,Workstation,13.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,32,512GB SSD,Intel Iris Xe Graphics,Windows 11,3.34,73239
+Dell,Ultrabook,17.2,1366x768,Intel Core i3,4,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,No OS,3.16,52176
+Asus,Workstation,12.4,1366x768,Intel Core i3,4,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.76,51293
+Acer,Notebook,12.8,Full HD 1920x1080,Intel Core i3,64,512GB SSD,Intel Iris Xe Graphics,No OS,1.51,98762
+HP,2 in 1 Convertible,12.7,1366x768,Intel Celeron,32,256GB SSD,Intel Iris Xe Graphics,Windows 10,1.75,70212
+Dell,Gaming,16.7,1366x768,Intel Celeron,32,512GB SSD,Nvidia GeForce RTX 3070,No OS,1.61,92359
+Asus,Netbook,15.3,IPS Panel Full HD 1920x1080,Intel Core i3,8,1TB SSD,AMD Radeon Graphics,Linux,2.55,46746
+MSI,2 in 1 Convertible,12.5,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD,Nvidia GeForce RTX 3070,Linux,2.31,59469
+Apple,Workstation,14.1,Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,Nvidia GeForce RTX 3070,macOS,3.18,143252
+HP,Gaming,15.1,1366x768,Intel Core i3,16,256GB SSD,AMD Radeon Graphics,No OS,3.39,67167
+HP,Workstation,12.1,Full HD 1920x1080,AMD Ryzen 7,16,1TB HDD,AMD Radeon Graphics,No OS,2.07,64975
+Acer,Notebook,16.6,1366x768,AMD Ryzen 7,64,256GB SSD,AMD Radeon Graphics,Windows 11,2.32,111581
+HP,Ultrabook,16.2,4K Ultra HD 3840x2160,Intel Core i3,32,1TB SSD,AMD Radeon Graphics,Windows 10,3.43,68829
+Dell,Gaming,14.5,4K Ultra HD 3840x2160,Intel Core i5,64,1TB SSD,AMD Radeon Graphics,macOS,1.76,127867
+Asus,Notebook,17.1,Full HD 1920x1080,Intel Core i3,16,256GB SSD,Nvidia GeForce RTX 3070,No OS,3.0,59624
+Asus,Notebook,14.0,Full HD 1920x1080,Intel Core i3,32,512GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.64,70139
+MSI,Gaming,17.2,Full HD 1920x1080,Intel Celeron,4,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,2.74,55907
+Apple,Workstation,15.4,IPS Panel Full HD 1920x1080,Intel Core i3,64,1TB HDD,Nvidia GeForce RTX 3060,macOS,1.71,127296
+Acer,Netbook,15.2,IPS Panel Full HD 1920x1080,Intel Core i5,64,1TB HDD,Nvidia GeForce GTX 1650,macOS,3.22,104625
+Apple,Notebook,12.5,IPS Panel Full HD 1920x1080,Intel Celeron,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,No OS,2.45,88310
+HP,2 in 1 Convertible,16.6,Full HD 1920x1080,Intel Core i7,4,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.55,60339
+MSI,Notebook,14.0,1366x768,Intel Core i7,4,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,1.64,55591
+Apple,Netbook,12.5,4K Ultra HD 3840x2160,AMD Ryzen 7,32,256GB SSD,AMD Radeon Graphics,macOS,2.29,102296
+Dell,Workstation,11.7,Full HD 1920x1080,AMD Ryzen 7,8,256GB SSD,Nvidia GeForce RTX 3070,Linux,3.41,69780
+Asus,Workstation,14.8,IPS Panel Full HD 1920x1080,Intel Core i5,64,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,2.95,107166
+HP,2 in 1 Convertible,14.6,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce RTX 3070,Windows 10,2.27,116933
+MSI,Notebook,15.7,Full HD 1920x1080,Intel Core i7,16,512GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.91,78420
+Apple,Workstation,16.7,Full HD 1920x1080,AMD Ryzen 7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,No OS,2.42,105082
+Acer,Netbook,12.1,IPS Panel Full HD 1920x1080,Intel Core i7,16,1TB HDD,Intel Iris Xe Graphics,No OS,2.9,62914
+Dell,Gaming,15.8,1366x768,Intel Core i5,16,1TB HDD,Nvidia GeForce RTX 3060,Linux,2.98,80004
+Dell,Ultrabook,12.7,IPS Panel Full HD 1920x1080,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3060,Windows 10,1.88,59540
+Apple,Ultrabook,16.5,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce RTX 3070,Windows 10,2.83,139341
+Asus,Ultrabook,16.3,Full HD 1920x1080,AMD Ryzen 5,16,512GB SSD,Nvidia GeForce GTX 1650,Windows 10,2.68,57842
+Apple,Notebook,14.7,1366x768,Intel Celeron,4,512GB SSD,AMD Radeon Graphics,Windows 10,3.4,57669
+HP,2 in 1 Convertible,15.6,IPS Panel Full HD 1920x1080,Intel Core i5,32,256GB SSD,Intel Iris Xe Graphics,macOS,3.33,77428
+Apple,Workstation,13.4,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.99,94854
+Dell,Gaming,14.3,4K Ultra HD 3840x2160,Intel Core i7,64,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.84,130980
+MSI,Netbook,16.3,Full HD 1920x1080,Intel Core i3,16,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,1.76,53539
+Apple,Gaming,14.2,4K Ultra HD 3840x2160,AMD Ryzen 5,32,1TB HDD,Nvidia GeForce GTX 1650,macOS,3.13,105583
+Asus,Netbook,13.6,4K Ultra HD 3840x2160,Intel Core i3,16,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.13,53335
+MSI,Notebook,14.4,IPS Panel Full HD 1920x1080,AMD Ryzen 7,64,1TB HDD,AMD Radeon Graphics,Windows 10,1.75,111934
+Acer,Ultrabook,16.3,Full HD 1920x1080,AMD Ryzen 5,4,1TB HDD,Nvidia GeForce GTX 1650,No OS,2.02,44769
+Lenovo,Notebook,13.5,1366x768,Intel Core i3,64,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,No OS,3.11,101720
+Apple,2 in 1 Convertible,12.6,IPS Panel Full HD 1920x1080,AMD Ryzen 7,4,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.46,83356
+Asus,2 in 1 Convertible,15.7,1366x768,Intel Core i7,8,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.19,59429
+MSI,Netbook,16.3,1366x768,AMD Ryzen 7,64,512GB SSD,Intel Iris Xe Graphics,Linux,2.28,114021
+Asus,Workstation,12.2,Full HD 1920x1080,Intel Celeron,64,1TB HDD,Nvidia GeForce RTX 3070,macOS,1.19,108081
+Acer,Workstation,13.0,4K Ultra HD 3840x2160,AMD Ryzen 5,32,256GB SSD,Nvidia GeForce GTX 1650,Windows 11,1.57,72074
+Dell,Netbook,12.4,Full HD 1920x1080,Intel Core i5,16,1TB HDD,AMD Radeon Graphics,Windows 10,3.08,59598
+Asus,2 in 1 Convertible,13.6,1366x768,Intel Core i7,4,512GB SSD,AMD Radeon Graphics,macOS,3.09,46606
+MSI,2 in 1 Convertible,14.2,IPS Panel Full HD 1920x1080,Intel Core i3,4,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,1.8,47150
+Asus,2 in 1 Convertible,15.9,1366x768,AMD Ryzen 5,32,256GB SSD,AMD Radeon Graphics,No OS,3.2,75932
+Asus,Notebook,15.3,IPS Panel Full HD 1920x1080,Intel Core i5,32,256GB SSD + 1TB HDD,Intel Iris Xe Graphics,Linux,2.95,76793
+Asus,2 in 1 Convertible,15.1,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,512GB SSD,Nvidia GeForce RTX 3070,No OS,2.1,71748
+HP,Gaming,13.6,Full HD 1920x1080,Intel Core i5,16,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,2.9,81806
+HP,Ultrabook,16.4,1366x768,AMD Ryzen 5,64,512GB SSD,Nvidia GeForce GTX 1650,No OS,3.41,107339
+Dell,2 in 1 Convertible,14.3,4K Ultra HD 3840x2160,AMD Ryzen 5,8,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.2,51702
+Apple,Netbook,17.2,1366x768,Intel Celeron,16,1TB HDD,Nvidia GeForce GTX 1650,No OS,1.67,67339
+Asus,Ultrabook,15.2,1366x768,Intel Celeron,32,1TB HDD,Intel Iris Xe Graphics,Windows 10,3.36,66925
+Acer,Notebook,12.3,4K Ultra HD 3840x2160,Intel Core i5,16,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,2.55,69235
+Apple,Netbook,15.5,Full HD 1920x1080,AMD Ryzen 7,4,512GB SSD,Nvidia GeForce RTX 3070,No OS,1.35,80982
+Acer,Ultrabook,13.5,1366x768,Intel Core i5,8,256GB SSD,Nvidia GeForce RTX 3070,Linux,2.47,61899
+Apple,Netbook,15.5,1366x768,AMD Ryzen 5,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Linux,2.3,128138
+Dell,Notebook,12.0,IPS Panel Full HD 1920x1080,AMD Ryzen 5,4,256GB SSD,Nvidia GeForce RTX 3060,Linux,3.15,55450
+Asus,Gaming,12.6,1366x768,Intel Core i3,4,1TB HDD,Nvidia GeForce RTX 3060,No OS,2.37,62395
+Asus,Notebook,16.5,4K Ultra HD 3840x2160,Intel Celeron,8,512GB SSD,Nvidia GeForce RTX 3060,No OS,1.71,53208
+Lenovo,Notebook,12.9,IPS Panel Full HD 1920x1080,Intel Core i3,64,1TB HDD,AMD Radeon Graphics,No OS,2.72,96194
+Acer,Netbook,16.4,Full HD 1920x1080,Intel Core i7,32,1TB HDD,AMD Radeon Graphics,Windows 10,2.4,78991
+Apple,Workstation,13.2,IPS Panel Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce GTX 1650,Windows 11,1.66,129498
+Apple,2 in 1 Convertible,15.3,4K Ultra HD 3840x2160,Intel Core i3,16,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.48,82438
+HP,2 in 1 Convertible,15.6,4K Ultra HD 3840x2160,Intel Core i5,4,1TB HDD,Nvidia GeForce RTX 3060,Windows 10,3.07,57178
+Lenovo,Gaming,14.5,IPS Panel Full HD 1920x1080,Intel Celeron,16,512GB SSD,Nvidia GeForce RTX 3070,Linux,1.17,72861
+MSI,Gaming,13.3,Full HD 1920x1080,Intel Celeron,32,1TB HDD,Nvidia GeForce RTX 3070,Windows 10,2.61,89518
+MSI,2 in 1 Convertible,12.8,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,1.94,66081
+HP,Workstation,11.8,Full HD 1920x1080,Intel Core i5,64,512GB SSD,Nvidia GeForce RTX 3060,Linux,1.8,118872
+HP,2 in 1 Convertible,13.3,IPS Panel Full HD 1920x1080,AMD Ryzen 7,16,1TB HDD,Nvidia GeForce GTX 1650,No OS,2.04,63515
+HP,Workstation,15.3,4K Ultra HD 3840x2160,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,Linux,1.92,77886
+Acer,Gaming,16.9,1366x768,Intel Core i7,32,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,3.1,111370
+Acer,Ultrabook,16.6,1366x768,Intel Core i5,32,1TB HDD,AMD Radeon Graphics,Windows 10,1.76,68416
+Dell,Netbook,16.0,Full HD 1920x1080,Intel Core i5,64,512GB SSD,Nvidia GeForce GTX 1650,macOS,2.86,107561
+Dell,Gaming,16.1,Full HD 1920x1080,Intel Core i5,32,1TB HDD,Nvidia GeForce GTX 1650,Windows 10,1.33,90302
+HP,Gaming,15.4,Full HD 1920x1080,AMD Ryzen 7,4,1TB HDD,Nvidia GeForce RTX 3060,Windows 11,3.38,77359
+Lenovo,Notebook,13.1,4K Ultra HD 3840x2160,Intel Core i3,32,1TB SSD,Nvidia GeForce RTX 3060,Linux,2.59,78986
+Apple,Notebook,16.8,IPS Panel Full HD 1920x1080,Intel Core i5,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,Windows 11,2.8,79515
+Acer,Notebook,15.4,4K Ultra HD 3840x2160,Intel Core i5,16,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.82,64165
+Lenovo,Netbook,14.8,1366x768,Intel Celeron,16,1TB SSD,Intel Iris Xe Graphics,Windows 10,2.09,55854
+Asus,Notebook,12.2,Full HD 1920x1080,Intel Core i7,64,1TB HDD,Intel Iris Xe Graphics,macOS,1.64,110709
+Acer,Workstation,14.1,IPS Panel Full HD 1920x1080,Intel Celeron,16,1TB SSD,Nvidia GeForce GTX 1650,No OS,3.34,52762
+Acer,2 in 1 Convertible,14.2,1366x768,Intel Celeron,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,2.27,104373
+Dell,Ultrabook,16.5,1366x768,Intel Core i7,64,1TB SSD,Nvidia GeForce RTX 3070,No OS,2.61,128063
+Apple,Gaming,14.7,1366x768,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 11,2.86,101426
+Apple,Workstation,13.8,4K Ultra HD 3840x2160,Intel Celeron,4,1TB SSD,Nvidia GeForce GTX 1650,No OS,1.99,61608
+MSI,Ultrabook,17.2,Full HD 1920x1080,Intel Core i3,32,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,macOS,2.83,69534
+MSI,Workstation,12.2,1366x768,Intel Celeron,32,1TB SSD,AMD Radeon Graphics,Windows 10,2.72,70495
+MSI,Workstation,14.0,Full HD 1920x1080,AMD Ryzen 5,64,1TB SSD,Nvidia GeForce GTX 1650,macOS,2.79,110012
+MSI,Gaming,11.8,4K Ultra HD 3840x2160,Intel Core i7,64,512GB SSD,Nvidia GeForce RTX 3060,macOS,2.27,137974
+Asus,2 in 1 Convertible,15.8,1366x768,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,2.02,64356
+Asus,Notebook,16.8,4K Ultra HD 3840x2160,AMD Ryzen 5,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3070,macOS,1.63,71104
+Acer,Netbook,13.2,4K Ultra HD 3840x2160,AMD Ryzen 7,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,Linux,3.08,91828
+HP,2 in 1 Convertible,16.5,Full HD 1920x1080,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3060,Linux,2.56,61245
+Dell,Netbook,13.3,1366x768,Intel Core i5,8,1TB SSD,AMD Radeon Graphics,Linux,2.17,53970
+Dell,Gaming,16.8,4K Ultra HD 3840x2160,Intel Celeron,16,256GB SSD + 1TB HDD,AMD Radeon Graphics,No OS,3.37,72685
+MSI,Gaming,15.9,1366x768,AMD Ryzen 5,8,256GB SSD,Nvidia GeForce RTX 3070,macOS,1.21,73271
+Acer,Gaming,16.2,Full HD 1920x1080,Intel Core i3,16,512GB SSD,AMD Radeon Graphics,Windows 10,3.14,65780
+Lenovo,Ultrabook,11.7,4K Ultra HD 3840x2160,AMD Ryzen 7,64,256GB SSD + 1TB HDD,Nvidia GeForce GTX 1650,Windows 10,3.49,115100
+HP,Netbook,17.1,Full HD 1920x1080,Intel Celeron,32,256GB SSD + 1TB HDD,AMD Radeon Graphics,No OS,3.23,71270
+Acer,2 in 1 Convertible,15.7,1366x768,Intel Core i5,4,256GB SSD,Nvidia GeForce RTX 3070,Windows 10,3.05,56011
+HP,2 in 1 Convertible,13.3,1366x768,AMD Ryzen 5,32,1TB SSD,Nvidia GeForce RTX 3070,Linux,2.0,89160
+HP,Workstation,16.3,Full HD 1920x1080,AMD Ryzen 7,16,512GB SSD,Nvidia GeForce RTX 3070,macOS,1.66,77016
+HP,Workstation,13.2,IPS Panel Full HD 1920x1080,Intel Celeron,16,256GB SSD + 1TB HDD,Nvidia GeForce RTX 3060,Windows 10,2.86,65560
+Acer,Workstation,16.6,4K Ultra HD 3840x2160,AMD Ryzen 7,32,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.83,86049
+MSI,Gaming,12.2,1366x768,Intel Core i5,16,512GB SSD,Nvidia GeForce RTX 3060,Windows 11,1.52,83551
+Dell,2 in 1 Convertible,15.6,1366x768,AMD Ryzen 5,8,1TB HDD,Intel Iris Xe Graphics,Windows 11,2.99,46204
+Dell,Netbook,14.7,4K Ultra HD 3840x2160,AMD Ryzen 7,8,1TB HDD,Nvidia GeForce GTX 1650,Windows 11,1.85,58018
+MSI,Gaming,12.2,Full HD 1920x1080,AMD Ryzen 7,16,512GB SSD,AMD Radeon Graphics,macOS,3.29,83818
+HP,Ultrabook,13.0,Full HD 1920x1080,Intel Core i7,16,256GB SSD,Nvidia GeForce RTX 3070,Linux,3.12,74124
+Lenovo,Workstation,11.7,Full HD 1920x1080,AMD Ryzen 7,8,512GB SSD,Intel Iris Xe Graphics,Linux,3.13,59471
+Apple,Gaming,14.3,IPS Panel Full HD 1920x1080,Intel Core i7,16,512GB SSD,Nvidia GeForce GTX 1650,Linux,2.95,98659
+Acer,Gaming,13.3,IPS Panel Full HD 1920x1080,AMD Ryzen 5,16,256GB SSD,Nvidia GeForce RTX 3060,macOS,3.21,84406
+Apple,Ultrabook,15.0,1366x768,Intel Celeron,32,256GB SSD,Nvidia GeForce RTX 3070,macOS,3.03,97818
+MSI,Notebook,13.3,Full HD 1920x1080,Intel Celeron,4,1TB SSD,Nvidia GeForce RTX 3060,Windows 11,2.55,51147
+Lenovo,2 in 1 Convertible,13.3,4K Ultra HD 3840x2160,AMD Ryzen 5,8,1TB SSD,Nvidia GeForce GTX 1650,Windows 10,1.81,54190
+Acer,Netbook,15.8,1366x768,AMD Ryzen 5,32,256GB SSD,Nvidia GeForce GTX 1650,No OS,3.23,76696
